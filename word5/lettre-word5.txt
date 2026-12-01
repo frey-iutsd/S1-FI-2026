@@ -1,0 +1,23 @@
+Martin Logistique
+Direction des ressources humaines
+2 rue Ambroise Croizat
+93200 Saint-Denis
+
+[Civilite] [Prenom] [Nom]
+[Adresse]
+[CodePostal] [Ville]
+
+Saint-Denis, le 1er décembre 2026
+
+Objet : votre avenant de télétravail
+
+[Civilite],
+
+À la suite de la nouvelle charte de télétravail, nous avons le plaisir de vous confirmer qu'à partir du 4 janvier 2027 vous pourrez travailler à distance [Jours] jour(s) par semaine, en accord avec votre responsable du service [Service].
+
+Votre avenant au contrat de travail est à signer avant le 18 décembre auprès du service des ressources humaines. Un ordinateur portable et un casque vous seront remis à cette occasion.
+
+Nous vous prions d'agréer, [Civilite], l'expression de nos salutations distinguées.
+
+La directrice des ressources humaines
+Nadia Ferhat
