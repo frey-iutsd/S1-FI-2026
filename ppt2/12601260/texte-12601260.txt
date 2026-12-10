@@ -22,7 +22,7 @@ Police du texte   : Segoe UI
 Logo : logo-12601260.png
 
 ==================================================================
-Diapositive 1 — disposition « Diapositive de titre »
+Diapositive 1 — disposition « Diapositive de titre » (exercice 7)
 ==================================================================
 Titre :
 Imprim'Express : financer une presse numérique grand format
@@ -32,7 +32,7 @@ Rendez-vous bancaire du 26 janvier 2027
 <Votre prénom> <VOTRE NOM>, assistant(e) de gestion
 
 ==================================================================
-Diapositive 2 — disposition « Titre et contenu »
+Diapositive 2 — disposition « Titre et contenu » (exercice 7)
 ==================================================================
 Titre :
 Qui sommes-nous ?
@@ -47,7 +47,7 @@ Contenu :
 - 1 445 000 € de chiffre d'affaires en 2025
 
 ==================================================================
-Diapositive 3 — disposition « Chiffre clé » (celle que vous créez)
+Diapositive 3 — disposition « Chiffre clé », celle que vous créez (exercice 8)
 ==================================================================
 Titre :
 Un chiffre d'affaires en hausse de 86 % en trois ans
@@ -68,7 +68,7 @@ Notes de l'orateur :
 Nous sous-traitons aujourd'hui tout le grand format : nous gagnons peu sur ces commandes et les délais sont de dix jours.
 
 ==================================================================
-Diapositive 4 — disposition « Chiffre clé »
+Diapositive 4 — disposition « Chiffre clé » (exercice 9)
 ==================================================================
 Titre :
 Trois activités qui se complètent
@@ -85,7 +85,7 @@ Commentaire (zone de droite) :
 - Grand format : des revenus réguliers
 
 ==================================================================
-Diapositive 5 — disposition « Titre et contenu », puis SmartArt
+Diapositive 5 — disposition « Titre et contenu », puis SmartArt (exercice 10)
 ==================================================================
 Titre :
 Le projet : une presse numérique grand format
@@ -97,7 +97,7 @@ Contenu (quatre étapes, à transformer en SmartArt) :
 - Juin 2027 : mise en service
 
 ==================================================================
-Diapositive 6 — disposition « Titre et contenu », avec un tableau
+Diapositive 6 — disposition « Titre et contenu », avec un tableau (exercice 11)
 ==================================================================
 Titre :
 Plan de financement : 85 000 € de besoins
@@ -111,7 +111,23 @@ Formation et stock de papier              26 000 €
 Total                                     85 000 €
 
 ==================================================================
-Diapositive 7 (facultative, pour le plaisir) — disposition « Titre seul »
+Diapositive 7 — disposition « Titre et contenu » (exercice 12)
+==================================================================
+Titre :
+Notre demande
+
+Contenu :
+- Un prêt de 85 000 € sur 4 ans
+- Un différé de remboursement de 6 mois
+- Une réponse avant fin février 2027
+
+==================================================================
+Pied de page — Insertion > En-tête/Pied (exercice 12)
+==================================================================
+Imprim'Express — Rendez-vous bancaire
+
+==================================================================
+Diapositive 8 (facultative, non notée) — disposition « Titre seul » (exercice 13)
 ==================================================================
 Titre :
 Ce que coûte le prêt
@@ -123,19 +139,3 @@ Texte sous l'équation (zone de texte) :
 C = 85 000 € empruntés, t = 0,35 % par mois (4,2 % par an), n = 48 mois
 Mensualité : M ≈ 1 927 €
 Coût total du crédit : 48 × M − C ≈ 7 500 €
-
-==================================================================
-Diapositive 8 — disposition « Titre et contenu »
-==================================================================
-Titre :
-Notre demande
-
-Contenu :
-- Un prêt de 85 000 € sur 4 ans
-- Un différé de remboursement de 6 mois
-- Une réponse avant fin février 2027
-
-==================================================================
-Pied de page (Insertion > En-tête/Pied)
-==================================================================
-Imprim'Express — Rendez-vous bancaire

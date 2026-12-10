@@ -22,7 +22,7 @@ Police du texte   : Calibri
 Logo : logo-12607665.png
 
 ==================================================================
-Diapositive 1 — disposition « Diapositive de titre »
+Diapositive 1 — disposition « Diapositive de titre » (exercice 7)
 ==================================================================
 Titre :
 Vertical 93 : financer l'extension de la salle
@@ -32,7 +32,7 @@ Rendez-vous bancaire du 11 janvier 2027
 <Votre prénom> <VOTRE NOM>, assistant(e) de gestion
 
 ==================================================================
-Diapositive 2 — disposition « Titre et contenu »
+Diapositive 2 — disposition « Titre et contenu » (exercice 7)
 ==================================================================
 Titre :
 Qui sommes-nous ?
@@ -47,7 +47,7 @@ Contenu :
 - 800 000 € de chiffre d'affaires en 2025
 
 ==================================================================
-Diapositive 3 — disposition « Chiffre clé » (celle que vous créez)
+Diapositive 3 — disposition « Chiffre clé », celle que vous créez (exercice 8)
 ==================================================================
 Titre :
 Un chiffre d'affaires en hausse de 72 % en trois ans
@@ -68,7 +68,7 @@ Notes de l'orateur :
 Le soir, la salle est pleine dès 18 h : les grimpeurs attendent pour accéder aux murs et certains se désabonnent.
 
 ==================================================================
-Diapositive 4 — disposition « Chiffre clé »
+Diapositive 4 — disposition « Chiffre clé » (exercice 9)
 ==================================================================
 Titre :
 Trois activités qui se complètent
@@ -85,7 +85,7 @@ Commentaire (zone de droite) :
 - Cours et stages : des revenus réguliers
 
 ==================================================================
-Diapositive 5 — disposition « Titre et contenu », puis SmartArt
+Diapositive 5 — disposition « Titre et contenu », puis SmartArt (exercice 10)
 ==================================================================
 Titre :
 Le projet : l'extension de la salle
@@ -97,7 +97,7 @@ Contenu (quatre étapes, à transformer en SmartArt) :
 - Septembre 2027 : réouverture
 
 ==================================================================
-Diapositive 6 — disposition « Titre et contenu », avec un tableau
+Diapositive 6 — disposition « Titre et contenu », avec un tableau (exercice 11)
 ==================================================================
 Titre :
 Plan de financement : 60 000 € de besoins
@@ -111,7 +111,23 @@ Trésorerie                                22 000 €
 Total                                     60 000 €
 
 ==================================================================
-Diapositive 7 (facultative, pour le plaisir) — disposition « Titre seul »
+Diapositive 7 — disposition « Titre et contenu » (exercice 12)
+==================================================================
+Titre :
+Notre demande
+
+Contenu :
+- Un prêt de 60 000 € sur 4 ans
+- Un différé de remboursement de 6 mois
+- Une réponse avant fin février 2027
+
+==================================================================
+Pied de page — Insertion > En-tête/Pied (exercice 12)
+==================================================================
+Vertical 93 — Rendez-vous bancaire
+
+==================================================================
+Diapositive 8 (facultative, non notée) — disposition « Titre seul » (exercice 13)
 ==================================================================
 Titre :
 Ce que coûte le prêt
@@ -123,19 +139,3 @@ Texte sous l'équation (zone de texte) :
 C = 60 000 € empruntés, t = 0,4 % par mois (4,8 % par an), n = 48 mois
 Mensualité : M ≈ 1 376 €
 Coût total du crédit : 48 × M − C ≈ 6 100 €
-
-==================================================================
-Diapositive 8 — disposition « Titre et contenu »
-==================================================================
-Titre :
-Notre demande
-
-Contenu :
-- Un prêt de 60 000 € sur 4 ans
-- Un différé de remboursement de 6 mois
-- Une réponse avant fin février 2027
-
-==================================================================
-Pied de page (Insertion > En-tête/Pied)
-==================================================================
-Vertical 93 — Rendez-vous bancaire

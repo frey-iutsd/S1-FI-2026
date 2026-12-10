@@ -22,7 +22,7 @@ Police du texte   : Segoe UI
 Logo : logo-12606998.png
 
 ==================================================================
-Diapositive 1 — disposition « Diapositive de titre »
+Diapositive 1 — disposition « Diapositive de titre » (exercice 7)
 ==================================================================
 Titre :
 Brasserie des Docks : financer une nouvelle salle de brassage
@@ -32,7 +32,7 @@ Rendez-vous bancaire du 11 janvier 2027
 <Votre prénom> <VOTRE NOM>, assistant(e) de gestion
 
 ==================================================================
-Diapositive 2 — disposition « Titre et contenu »
+Diapositive 2 — disposition « Titre et contenu » (exercice 7)
 ==================================================================
 Titre :
 Qui sommes-nous ?
@@ -47,7 +47,7 @@ Contenu :
 - 740 000 € de chiffre d'affaires en 2025
 
 ==================================================================
-Diapositive 3 — disposition « Chiffre clé » (celle que vous créez)
+Diapositive 3 — disposition « Chiffre clé », celle que vous créez (exercice 8)
 ==================================================================
 Titre :
 Un chiffre d'affaires en hausse de 111 % en trois ans
@@ -68,7 +68,7 @@ Notes de l'orateur :
 Nos cuves sont pleines toute l'année : trois bars nous demandent des fûts que nous ne pouvons pas leur livrer.
 
 ==================================================================
-Diapositive 4 — disposition « Chiffre clé »
+Diapositive 4 — disposition « Chiffre clé » (exercice 9)
 ==================================================================
 Titre :
 Trois activités qui se complètent
@@ -85,7 +85,7 @@ Commentaire (zone de droite) :
 - Visites et dégustations : des revenus réguliers
 
 ==================================================================
-Diapositive 5 — disposition « Titre et contenu », puis SmartArt
+Diapositive 5 — disposition « Titre et contenu », puis SmartArt (exercice 10)
 ==================================================================
 Titre :
 Le projet : une nouvelle salle de brassage
@@ -97,7 +97,7 @@ Contenu (quatre étapes, à transformer en SmartArt) :
 - Juillet 2027 : premier brassin
 
 ==================================================================
-Diapositive 6 — disposition « Titre et contenu », avec un tableau
+Diapositive 6 — disposition « Titre et contenu », avec un tableau (exercice 11)
 ==================================================================
 Titre :
 Plan de financement : 115 000 € de besoins
@@ -111,7 +111,23 @@ Stock de matières premières               37 000 €
 Total                                    115 000 €
 
 ==================================================================
-Diapositive 7 (facultative, pour le plaisir) — disposition « Titre seul »
+Diapositive 7 — disposition « Titre et contenu » (exercice 12)
+==================================================================
+Titre :
+Notre demande
+
+Contenu :
+- Un prêt de 115 000 € sur 5 ans
+- Un différé de remboursement de 3 mois
+- Une réponse avant fin février 2027
+
+==================================================================
+Pied de page — Insertion > En-tête/Pied (exercice 12)
+==================================================================
+Brasserie des Docks — Rendez-vous bancaire
+
+==================================================================
+Diapositive 8 (facultative, non notée) — disposition « Titre seul » (exercice 13)
 ==================================================================
 Titre :
 Ce que coûte le prêt
@@ -123,19 +139,3 @@ Texte sous l'équation (zone de texte) :
 C = 115 000 € empruntés, t = 0,3 % par mois (3,6 % par an), n = 60 mois
 Mensualité : M ≈ 2 097 €
 Coût total du crédit : 60 × M − C ≈ 10 800 €
-
-==================================================================
-Diapositive 8 — disposition « Titre et contenu »
-==================================================================
-Titre :
-Notre demande
-
-Contenu :
-- Un prêt de 115 000 € sur 5 ans
-- Un différé de remboursement de 3 mois
-- Une réponse avant fin février 2027
-
-==================================================================
-Pied de page (Insertion > En-tête/Pied)
-==================================================================
-Brasserie des Docks — Rendez-vous bancaire

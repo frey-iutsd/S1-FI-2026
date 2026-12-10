@@ -22,7 +22,7 @@ Police du texte   : Segoe UI
 Logo : logo-12608704.png
 
 ==================================================================
-Diapositive 1 — disposition « Diapositive de titre »
+Diapositive 1 — disposition « Diapositive de titre » (exercice 7)
 ==================================================================
 Titre :
 Second Souffle : financer une deuxième boutique
@@ -32,7 +32,7 @@ Rendez-vous bancaire du 20 janvier 2027
 <Votre prénom> <VOTRE NOM>, assistant(e) de gestion
 
 ==================================================================
-Diapositive 2 — disposition « Titre et contenu »
+Diapositive 2 — disposition « Titre et contenu » (exercice 7)
 ==================================================================
 Titre :
 Qui sommes-nous ?
@@ -47,7 +47,7 @@ Contenu :
 - 565 000 € de chiffre d'affaires en 2025
 
 ==================================================================
-Diapositive 3 — disposition « Chiffre clé » (celle que vous créez)
+Diapositive 3 — disposition « Chiffre clé », celle que vous créez (exercice 8)
 ==================================================================
 Titre :
 Un chiffre d'affaires en hausse de 71 % en trois ans
@@ -68,7 +68,7 @@ Notes de l'orateur :
 La boutique actuelle traite plus de quarante réparations par jour : le délai est passé de deux heures à trois jours.
 
 ==================================================================
-Diapositive 4 — disposition « Chiffre clé »
+Diapositive 4 — disposition « Chiffre clé » (exercice 9)
 ==================================================================
 Titre :
 Trois activités qui se complètent
@@ -85,7 +85,7 @@ Commentaire (zone de droite) :
 - Accessoires : des revenus réguliers
 
 ==================================================================
-Diapositive 5 — disposition « Titre et contenu », puis SmartArt
+Diapositive 5 — disposition « Titre et contenu », puis SmartArt (exercice 10)
 ==================================================================
 Titre :
 Le projet : une deuxième boutique à Bondy
@@ -97,7 +97,7 @@ Contenu (quatre étapes, à transformer en SmartArt) :
 - Septembre 2027 : ouverture
 
 ==================================================================
-Diapositive 6 — disposition « Titre et contenu », avec un tableau
+Diapositive 6 — disposition « Titre et contenu », avec un tableau (exercice 11)
 ==================================================================
 Titre :
 Plan de financement : 110 000 € de besoins
@@ -111,7 +111,23 @@ Trésorerie de démarrage                   31 000 €
 Total                                    110 000 €
 
 ==================================================================
-Diapositive 7 (facultative, pour le plaisir) — disposition « Titre seul »
+Diapositive 7 — disposition « Titre et contenu » (exercice 12)
+==================================================================
+Titre :
+Notre demande
+
+Contenu :
+- Un prêt de 110 000 € sur 5 ans
+- Un différé de remboursement de 6 mois
+- Une réponse avant fin février 2027
+
+==================================================================
+Pied de page — Insertion > En-tête/Pied (exercice 12)
+==================================================================
+Second Souffle — Rendez-vous bancaire
+
+==================================================================
+Diapositive 8 (facultative, non notée) — disposition « Titre seul » (exercice 13)
 ==================================================================
 Titre :
 Ce que coûte le prêt
@@ -123,19 +139,3 @@ Texte sous l'équation (zone de texte) :
 C = 110 000 € empruntés, t = 0,25 % par mois (3,0 % par an), n = 60 mois
 Mensualité : M ≈ 1 977 €
 Coût total du crédit : 60 × M − C ≈ 8 600 €
-
-==================================================================
-Diapositive 8 — disposition « Titre et contenu »
-==================================================================
-Titre :
-Notre demande
-
-Contenu :
-- Un prêt de 110 000 € sur 5 ans
-- Un différé de remboursement de 6 mois
-- Une réponse avant fin février 2027
-
-==================================================================
-Pied de page (Insertion > En-tête/Pied)
-==================================================================
-Second Souffle — Rendez-vous bancaire
