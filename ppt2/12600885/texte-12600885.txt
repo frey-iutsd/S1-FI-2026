@@ -9,9 +9,9 @@ ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer
 ==================================================================
 CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
 ==================================================================
-Anthracite  : code hexadécimal 333F48   (Rouge 51, Vert 63, Bleu 72)
-Rouge       : code hexadécimal D7263D   (Rouge 215, Vert 38, Bleu 61)
-Gris perle  : code hexadécimal B8C4CC   (Rouge 184, Vert 196, Bleu 204)
+Anthracite  : Rouge 51, Vert 63, Bleu 72
+Rouge       : Rouge 215, Vert 38, Bleu 61
+Gris perle  : Rouge 184, Vert 196, Bleu 204
 Police des titres : Century Gothic
 Police du texte   : Candara
 Logo : logo-12600885.png

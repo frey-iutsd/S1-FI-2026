@@ -9,9 +9,9 @@ ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer
 ==================================================================
 CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
 ==================================================================
-Vert sapin  : code hexadécimal 1E5B4F   (Rouge 30, Vert 91, Bleu 79)
-Orange      : code hexadécimal E07A2F   (Rouge 224, Vert 122, Bleu 47)
-Vert d'eau  : code hexadécimal 8FB8A8   (Rouge 143, Vert 184, Bleu 168)
+Vert sapin  : Rouge 30, Vert 91, Bleu 79
+Orange      : Rouge 224, Vert 122, Bleu 47
+Vert d'eau  : Rouge 143, Vert 184, Bleu 168
 Police des titres : Book Antiqua
 Police du texte   : Franklin Gothic Book
 Logo : logo-12605963.png

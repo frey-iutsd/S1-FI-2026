@@ -9,9 +9,9 @@ ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer
 ==================================================================
 CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
 ==================================================================
-Bleu nuit  : code hexadécimal 1F3A5F   (Rouge 31, Vert 58, Bleu 95)
-Corail     : code hexadécimal E8684A   (Rouge 232, Vert 104, Bleu 74)
-Bleu ciel  : code hexadécimal 9DC3E6   (Rouge 157, Vert 195, Bleu 230)
+Bleu nuit  : Rouge 31, Vert 58, Bleu 95
+Corail     : Rouge 232, Vert 104, Bleu 74
+Bleu ciel  : Rouge 157, Vert 195, Bleu 230
 Police des titres : Century Gothic
 Police du texte   : Candara
 Logo : logo-secours-4.png

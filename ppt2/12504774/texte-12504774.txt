@@ -9,9 +9,9 @@ ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer
 ==================================================================
 CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
 ==================================================================
-Chocolat       : code hexadécimal 4E342E   (Rouge 78, Vert 52, Bleu 46)
-Vert émeraude  : code hexadécimal 2E8B57   (Rouge 46, Vert 139, Bleu 87)
-Crème          : code hexadécimal E6D5B8   (Rouge 230, Vert 213, Bleu 184)
+Chocolat       : Rouge 78, Vert 52, Bleu 46
+Vert émeraude  : Rouge 46, Vert 139, Bleu 87
+Crème          : Rouge 230, Vert 213, Bleu 184
 Police des titres : Century Gothic
 Police du texte   : Candara
 Logo : logo-12504774.png

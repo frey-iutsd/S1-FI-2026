@@ -9,9 +9,9 @@ ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer
 ==================================================================
 CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
 ==================================================================
-Bleu roi        : code hexadécimal 1D4E89   (Rouge 29, Vert 78, Bleu 137)
-Rose framboise  : code hexadécimal D81E5B   (Rouge 216, Vert 30, Bleu 91)
-Bleu glacier    : code hexadécimal A7C7E7   (Rouge 167, Vert 199, Bleu 231)
+Bleu roi        : Rouge 29, Vert 78, Bleu 137
+Rose framboise  : Rouge 216, Vert 30, Bleu 91
+Bleu glacier    : Rouge 167, Vert 199, Bleu 231
 Police des titres : Georgia
 Police du texte   : Segoe UI
 Logo : logo-12601260.png

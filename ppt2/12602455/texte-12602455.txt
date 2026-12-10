@@ -9,9 +9,9 @@ ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer
 ==================================================================
 CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
 ==================================================================
-Marine       : code hexadécimal 14213D   (Rouge 20, Vert 33, Bleu 61)
-Orange vif   : code hexadécimal FCA311   (Rouge 252, Vert 163, Bleu 17)
-Gris bleuté  : code hexadécimal A9B8C9   (Rouge 169, Vert 184, Bleu 201)
+Marine       : Rouge 20, Vert 33, Bleu 61
+Orange vif   : Rouge 252, Vert 163, Bleu 17
+Gris bleuté  : Rouge 169, Vert 184, Bleu 201
 Police des titres : Century Gothic
 Police du texte   : Candara
 Logo : logo-12602455.png

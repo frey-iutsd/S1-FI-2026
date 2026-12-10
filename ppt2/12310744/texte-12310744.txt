@@ -9,9 +9,9 @@ ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer
 ==================================================================
 CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
 ==================================================================
-Bordeaux     : code hexadécimal 7A1F3D   (Rouge 122, Vert 31, Bleu 61)
-Doré         : code hexadécimal D4A017   (Rouge 212, Vert 160, Bleu 23)
-Rose poudré  : code hexadécimal E8B4C0   (Rouge 232, Vert 180, Bleu 192)
+Bordeaux     : Rouge 122, Vert 31, Bleu 61
+Doré         : Rouge 212, Vert 160, Bleu 23
+Rose poudré  : Rouge 232, Vert 180, Bleu 192
 Police des titres : Book Antiqua
 Police du texte   : Franklin Gothic Book
 Logo : logo-12310744.png

@@ -9,9 +9,9 @@ ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer
 ==================================================================
 CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
 ==================================================================
-Prune      : code hexadécimal 5B2A4E   (Rouge 91, Vert 42, Bleu 78)
-Vert anis  : code hexadécimal 8DB33A   (Rouge 141, Vert 179, Bleu 58)
-Mauve      : code hexadécimal C9A8C4   (Rouge 201, Vert 168, Bleu 196)
+Prune      : Rouge 91, Vert 42, Bleu 78
+Vert anis  : Rouge 141, Vert 179, Bleu 58
+Mauve      : Rouge 201, Vert 168, Bleu 196
 Police des titres : Rockwell
 Police du texte   : Calibri
 Logo : logo-12608141.png

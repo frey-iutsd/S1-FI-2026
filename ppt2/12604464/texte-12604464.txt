@@ -9,9 +9,9 @@ ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer
 ==================================================================
 CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
 ==================================================================
-Brun       : code hexadécimal 5C3A21   (Rouge 92, Vert 58, Bleu 33)
-Turquoise  : code hexadécimal 1B998B   (Rouge 27, Vert 153, Bleu 139)
-Sable      : code hexadécimal D9C3A0   (Rouge 217, Vert 195, Bleu 160)
+Brun       : Rouge 92, Vert 58, Bleu 33
+Turquoise  : Rouge 27, Vert 153, Bleu 139
+Sable      : Rouge 217, Vert 195, Bleu 160
 Police des titres : Constantia
 Police du texte   : Corbel
 Logo : logo-12604464.png

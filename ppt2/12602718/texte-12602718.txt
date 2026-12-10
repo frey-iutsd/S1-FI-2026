@@ -9,9 +9,9 @@ ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer
 ==================================================================
 CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
 ==================================================================
-Violet   : code hexadécimal 4B2E83   (Rouge 75, Vert 46, Bleu 131)
-Jaune    : code hexadécimal F2B705   (Rouge 242, Vert 183, Bleu 5)
-Lavande  : code hexadécimal B9A7D9   (Rouge 185, Vert 167, Bleu 217)
+Violet   : Rouge 75, Vert 46, Bleu 131
+Jaune    : Rouge 242, Vert 183, Bleu 5
+Lavande  : Rouge 185, Vert 167, Bleu 217
 Police des titres : Book Antiqua
 Police du texte   : Franklin Gothic Book
 Logo : logo-12602718.png

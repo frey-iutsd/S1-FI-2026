@@ -9,9 +9,9 @@ ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer
 ==================================================================
 CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
 ==================================================================
-Bleu canard  : code hexadécimal 0F5257   (Rouge 15, Vert 82, Bleu 87)
-Moutarde     : code hexadécimal D19C1D   (Rouge 209, Vert 156, Bleu 29)
-Menthe       : code hexadécimal 9FD8CB   (Rouge 159, Vert 216, Bleu 203)
+Bleu canard  : Rouge 15, Vert 82, Bleu 87
+Moutarde     : Rouge 209, Vert 156, Bleu 29
+Menthe       : Rouge 159, Vert 216, Bleu 203
 Police des titres : Constantia
 Police du texte   : Corbel
 Logo : logo-12601862.png

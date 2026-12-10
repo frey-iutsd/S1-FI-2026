@@ -9,9 +9,9 @@ ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer
 ==================================================================
 CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
 ==================================================================
-Vert olive  : code hexadécimal 4F5D2F   (Rouge 79, Vert 93, Bleu 47)
-Terracotta  : code hexadécimal C8553D   (Rouge 200, Vert 85, Bleu 61)
-Beige       : code hexadécimal DDD3B8   (Rouge 221, Vert 211, Bleu 184)
+Vert olive  : Rouge 79, Vert 93, Bleu 47
+Terracotta  : Rouge 200, Vert 85, Bleu 61
+Beige       : Rouge 221, Vert 211, Bleu 184
 Police des titres : Georgia
 Police du texte   : Segoe UI
 Logo : logo-12604824.png
