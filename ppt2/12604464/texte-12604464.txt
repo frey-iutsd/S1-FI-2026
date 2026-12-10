@@ -1,0 +1,141 @@
+BRASSERIE DU FAUBOURG — RENDEZ-VOUS À LA BANQUE
+Texte de la présentation (PowerPoint 2) — fichier 12604464
+
+Copiez le texte morceau par morceau (un titre, puis son contenu) et collez-le SANS mise en forme
+(clic droit > Options de collage > Conserver uniquement le texte).
+Les lignes qui commencent par « - » sont de niveau 1, celles qui commencent par « -- » de niveau 2 :
+ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer au niveau 2).
+
+==================================================================
+CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
+==================================================================
+Brun       : code hexadécimal 5C3A21   (Rouge 92, Vert 58, Bleu 33)
+Turquoise  : code hexadécimal 1B998B   (Rouge 27, Vert 153, Bleu 139)
+Sable      : code hexadécimal D9C3A0   (Rouge 217, Vert 195, Bleu 160)
+Police des titres : Constantia
+Police du texte   : Corbel
+Logo : logo-12604464.png
+
+Cases du thème :
+  Texte/arrière-plan - Sombre 2 et Accentuation 1 : brun
+  Accentuation 2 : turquoise
+  Accentuation 3 : sable
+
+==================================================================
+Diapositive 1 — disposition « Diapositive de titre »
+==================================================================
+Titre :
+Brasserie du Faubourg : financer une nouvelle salle de brassage
+
+Sous-titre (deux lignes, à la place du numéro) :
+Rendez-vous bancaire du 24 janvier 2027
+<Votre prénom> <VOTRE NOM>, assistant(e) de gestion
+
+==================================================================
+Diapositive 2 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Qui sommes-nous ?
+
+Contenu :
+- Une brasserie artisanale à Pierrefitte-sur-Seine, créée en 2019
+- Trois activités
+-- Bouteilles en magasin
+-- Fûts pour les bars
+-- Visites et dégustations
+- 12 salariés
+- 750 000 € de chiffre d'affaires en 2025
+
+==================================================================
+Diapositive 3 — disposition « Chiffre clé » (celle que vous créez)
+==================================================================
+Titre :
+Un chiffre d'affaires en hausse de 61 % en trois ans
+
+Graphique : histogramme groupé (colonnes)
+Année   Chiffre d'affaires (k€)
+2022    465
+2023    520
+2024    595
+2025    750
+
+Commentaire (zone de droite) :
+- +61 % entre 2022 et 2025
+- Croissance chaque année
+- Capacité actuelle atteinte
+
+Notes de l'orateur :
+Nos cuves sont pleines toute l'année : trois bars nous demandent des fûts que nous ne pouvons pas leur livrer.
+
+==================================================================
+Diapositive 4 — disposition « Chiffre clé »
+==================================================================
+Titre :
+Trois activités qui se complètent
+
+Graphique : secteurs
+Activité                                    Part du chiffre d'affaires 2025
+Bouteilles en magasin                       45 %
+Fûts pour les bars                          30 %
+Visites et dégustations                     25 %
+
+Commentaire (zone de droite) :
+- Bouteilles en magasin : l'activité principale
+- Fûts pour les bars : des clients fidèles
+- Visites et dégustations : des revenus réguliers
+
+==================================================================
+Diapositive 5 — disposition « Titre et contenu », puis SmartArt
+==================================================================
+Titre :
+Le projet : une nouvelle salle de brassage
+
+Contenu (quatre étapes, à transformer en SmartArt) :
+- Janvier 2027 : accord de financement
+- Février 2027 : commande des cuves
+- Mars-avril 2027 : installation
+- Mai 2027 : premier brassin
+
+==================================================================
+Diapositive 6 — disposition « Titre et contenu », avec un tableau
+==================================================================
+Titre :
+Plan de financement : 75 000 € de besoins
+
+Tableau (2 colonnes, 6 lignes) :
+Besoin                                  Montant
+Cuves de fermentation                     18 000 €
+Embouteilleuse                            28 000 €
+Travaux du local                          15 000 €
+Stock de matières premières               14 000 €
+Total                                     75 000 €
+
+==================================================================
+Diapositive 7 (facultative, pour le plaisir) — disposition « Titre seul »
+==================================================================
+Titre :
+Ce que coûte le prêt
+
+Équation à écrire avec Insertion > Équation :
+M = C × t / (1 − (1 + t)^(−n))
+
+Texte sous l'équation (zone de texte) :
+C = 75 000 € empruntés, t = 0,3 % par mois (3,6 % par an), n = 84 mois
+Mensualité : M ≈ 1 011 €
+Coût total du crédit : 84 × M − C ≈ 10 000 €
+
+==================================================================
+Diapositive 8 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Notre demande
+
+Contenu :
+- Un prêt de 75 000 € sur 7 ans
+- Un différé de remboursement de 3 mois
+- Une réponse avant fin février 2027
+
+==================================================================
+Pied de page (Insertion > En-tête/Pied)
+==================================================================
+Brasserie du Faubourg — Rendez-vous bancaire

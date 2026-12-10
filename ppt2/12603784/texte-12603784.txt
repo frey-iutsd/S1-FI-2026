@@ -1,0 +1,141 @@
+SAVEURS & PARTAGE — RENDEZ-VOUS À LA BANQUE
+Texte de la présentation (PowerPoint 2) — fichier 12603784
+
+Copiez le texte morceau par morceau (un titre, puis son contenu) et collez-le SANS mise en forme
+(clic droit > Options de collage > Conserver uniquement le texte).
+Les lignes qui commencent par « - » sont de niveau 1, celles qui commencent par « -- » de niveau 2 :
+ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer au niveau 2).
+
+==================================================================
+CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
+==================================================================
+Chocolat       : code hexadécimal 4E342E   (Rouge 78, Vert 52, Bleu 46)
+Vert émeraude  : code hexadécimal 2E8B57   (Rouge 46, Vert 139, Bleu 87)
+Crème          : code hexadécimal E6D5B8   (Rouge 230, Vert 213, Bleu 184)
+Police des titres : Palatino Linotype
+Police du texte   : Verdana
+Logo : logo-12603784.png
+
+Cases du thème :
+  Texte/arrière-plan - Sombre 2 et Accentuation 1 : chocolat
+  Accentuation 2 : vert émeraude
+  Accentuation 3 : crème
+
+==================================================================
+Diapositive 1 — disposition « Diapositive de titre »
+==================================================================
+Titre :
+Saveurs & Partage : financer une cuisine centrale
+
+Sous-titre (deux lignes, à la place du numéro) :
+Rendez-vous bancaire du 28 janvier 2027
+<Votre prénom> <VOTRE NOM>, assistant(e) de gestion
+
+==================================================================
+Diapositive 2 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Qui sommes-nous ?
+
+Contenu :
+- Un traiteur à Aubervilliers, créé en 2020
+- Trois activités
+-- Mariages et fêtes
+-- Repas d'entreprise
+-- Plateaux-repas
+- 6 salariés
+- 1 110 000 € de chiffre d'affaires en 2025
+
+==================================================================
+Diapositive 3 — disposition « Chiffre clé » (celle que vous créez)
+==================================================================
+Titre :
+Un chiffre d'affaires en hausse de 63 % en trois ans
+
+Graphique : histogramme groupé (colonnes)
+Année   Chiffre d'affaires (k€)
+2022    680
+2023    850
+2024    965
+2025    1110
+
+Commentaire (zone de droite) :
+- +63 % entre 2022 et 2025
+- Croissance chaque année
+- Capacité actuelle atteinte
+
+Notes de l'orateur :
+Notre cuisine actuelle est trop petite : nous refusons des commandes d'entreprises chaque semaine en décembre et en juin.
+
+==================================================================
+Diapositive 4 — disposition « Chiffre clé »
+==================================================================
+Titre :
+Trois activités qui se complètent
+
+Graphique : secteurs
+Activité                                    Part du chiffre d'affaires 2025
+Mariages et fêtes                           40 %
+Repas d'entreprise                          35 %
+Plateaux-repas                              25 %
+
+Commentaire (zone de droite) :
+- Mariages et fêtes : l'activité principale
+- Repas d'entreprise : des clients fidèles
+- Plateaux-repas : des revenus réguliers
+
+==================================================================
+Diapositive 5 — disposition « Titre et contenu », puis SmartArt
+==================================================================
+Titre :
+Le projet : une cuisine centrale
+
+Contenu (quatre étapes, à transformer en SmartArt) :
+- Février 2027 : accord de financement
+- Mars 2027 : signature du bail
+- Avril-mai 2027 : travaux et équipement
+- Juin 2027 : première livraison
+
+==================================================================
+Diapositive 6 — disposition « Titre et contenu », avec un tableau
+==================================================================
+Titre :
+Plan de financement : 100 000 € de besoins
+
+Tableau (2 colonnes, 6 lignes) :
+Besoin                                  Montant
+Travaux de la cuisine                     17 000 €
+Fours et chambres froides                 16 000 €
+Camion réfrigéré                          19 000 €
+Trésorerie de démarrage                   48 000 €
+Total                                    100 000 €
+
+==================================================================
+Diapositive 7 (facultative, pour le plaisir) — disposition « Titre seul »
+==================================================================
+Titre :
+Ce que coûte le prêt
+
+Équation à écrire avec Insertion > Équation :
+M = C × t / (1 − (1 + t)^(−n))
+
+Texte sous l'équation (zone de texte) :
+C = 100 000 € empruntés, t = 0,3 % par mois (3,6 % par an), n = 48 mois
+Mensualité : M ≈ 2 240 €
+Coût total du crédit : 48 × M − C ≈ 7 500 €
+
+==================================================================
+Diapositive 8 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Notre demande
+
+Contenu :
+- Un prêt de 100 000 € sur 4 ans
+- Un différé de remboursement de 6 mois
+- Une réponse avant fin février 2027
+
+==================================================================
+Pied de page (Insertion > En-tête/Pied)
+==================================================================
+Saveurs & Partage — Rendez-vous bancaire

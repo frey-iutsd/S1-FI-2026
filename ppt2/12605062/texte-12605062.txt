@@ -1,0 +1,141 @@
+AUTO-ÉCOLE DU CANAL — RENDEZ-VOUS À LA BANQUE
+Texte de la présentation (PowerPoint 2) — fichier 12605062
+
+Copiez le texte morceau par morceau (un titre, puis son contenu) et collez-le SANS mise en forme
+(clic droit > Options de collage > Conserver uniquement le texte).
+Les lignes qui commencent par « - » sont de niveau 1, celles qui commencent par « -- » de niveau 2 :
+ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer au niveau 2).
+
+==================================================================
+CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
+==================================================================
+Brun       : code hexadécimal 5C3A21   (Rouge 92, Vert 58, Bleu 33)
+Turquoise  : code hexadécimal 1B998B   (Rouge 27, Vert 153, Bleu 139)
+Sable      : code hexadécimal D9C3A0   (Rouge 217, Vert 195, Bleu 160)
+Police des titres : Georgia
+Police du texte   : Segoe UI
+Logo : logo-12605062.png
+
+Cases du thème :
+  Texte/arrière-plan - Sombre 2 et Accentuation 1 : brun
+  Accentuation 2 : turquoise
+  Accentuation 3 : sable
+
+==================================================================
+Diapositive 1 — disposition « Diapositive de titre »
+==================================================================
+Titre :
+Auto-École du Canal : financer des voitures électriques et un simulateur
+
+Sous-titre (deux lignes, à la place du numéro) :
+Rendez-vous bancaire du 28 janvier 2027
+<Votre prénom> <VOTRE NOM>, assistant(e) de gestion
+
+==================================================================
+Diapositive 2 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Qui sommes-nous ?
+
+Contenu :
+- Une auto-école à Villetaneuse, créée en 2014
+- Trois activités
+-- Leçons de conduite
+-- Code de la route
+-- Conduite accompagnée
+- 9 salariés
+- 835 000 € de chiffre d'affaires en 2025
+
+==================================================================
+Diapositive 3 — disposition « Chiffre clé » (celle que vous créez)
+==================================================================
+Titre :
+Un chiffre d'affaires en hausse de 88 % en trois ans
+
+Graphique : histogramme groupé (colonnes)
+Année   Chiffre d'affaires (k€)
+2022    445
+2023    505
+2024    665
+2025    835
+
+Commentaire (zone de droite) :
+- +88 % entre 2022 et 2025
+- Croissance chaque année
+- Capacité actuelle atteinte
+
+Notes de l'orateur :
+Les élèves attendent plus de deux mois pour une leçon : nous manquons de voitures, et le simulateur permettra de préparer les débutants.
+
+==================================================================
+Diapositive 4 — disposition « Chiffre clé »
+==================================================================
+Titre :
+Trois activités qui se complètent
+
+Graphique : secteurs
+Activité                                    Part du chiffre d'affaires 2025
+Leçons de conduite                          60 %
+Code de la route                            25 %
+Conduite accompagnée                        15 %
+
+Commentaire (zone de droite) :
+- Leçons de conduite : l'activité principale
+- Code de la route : des clients fidèles
+- Conduite accompagnée : des revenus réguliers
+
+==================================================================
+Diapositive 5 — disposition « Titre et contenu », puis SmartArt
+==================================================================
+Titre :
+Le projet : des voitures électriques et un simulateur
+
+Contenu (quatre étapes, à transformer en SmartArt) :
+- Février 2027 : accord de financement
+- Mars 2027 : commande des véhicules
+- Avril-mai 2027 : formation des moniteurs
+- Juin 2027 : premières leçons
+
+==================================================================
+Diapositive 6 — disposition « Titre et contenu », avec un tableau
+==================================================================
+Titre :
+Plan de financement : 105 000 € de besoins
+
+Tableau (2 colonnes, 6 lignes) :
+Besoin                                  Montant
+Deux voitures électriques                 21 000 €
+Simulateur de conduite                    31 000 €
+Bornes de recharge                        33 000 €
+Formation des moniteurs                   20 000 €
+Total                                    105 000 €
+
+==================================================================
+Diapositive 7 (facultative, pour le plaisir) — disposition « Titre seul »
+==================================================================
+Titre :
+Ce que coûte le prêt
+
+Équation à écrire avec Insertion > Équation :
+M = C × t / (1 − (1 + t)^(−n))
+
+Texte sous l'équation (zone de texte) :
+C = 105 000 € empruntés, t = 0,35 % par mois (4,2 % par an), n = 48 mois
+Mensualité : M ≈ 2 380 €
+Coût total du crédit : 48 × M − C ≈ 9 300 €
+
+==================================================================
+Diapositive 8 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Notre demande
+
+Contenu :
+- Un prêt de 105 000 € sur 4 ans
+- Un différé de remboursement de 3 mois
+- Une réponse avant fin février 2027
+
+==================================================================
+Pied de page (Insertion > En-tête/Pied)
+==================================================================
+Auto-École du Canal — Rendez-vous bancaire

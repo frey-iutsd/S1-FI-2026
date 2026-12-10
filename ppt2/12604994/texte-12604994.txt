@@ -1,0 +1,141 @@
+ATELIER PAPIER PLUME — RENDEZ-VOUS À LA BANQUE
+Texte de la présentation (PowerPoint 2) — fichier 12604994
+
+Copiez le texte morceau par morceau (un titre, puis son contenu) et collez-le SANS mise en forme
+(clic droit > Options de collage > Conserver uniquement le texte).
+Les lignes qui commencent par « - » sont de niveau 1, celles qui commencent par « -- » de niveau 2 :
+ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer au niveau 2).
+
+==================================================================
+CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
+==================================================================
+Prune      : code hexadécimal 5B2A4E   (Rouge 91, Vert 42, Bleu 78)
+Vert anis  : code hexadécimal 8DB33A   (Rouge 141, Vert 179, Bleu 58)
+Mauve      : code hexadécimal C9A8C4   (Rouge 201, Vert 168, Bleu 196)
+Police des titres : Century Gothic
+Police du texte   : Candara
+Logo : logo-12604994.png
+
+Cases du thème :
+  Texte/arrière-plan - Sombre 2 et Accentuation 1 : prune
+  Accentuation 2 : vert anis
+  Accentuation 3 : mauve
+
+==================================================================
+Diapositive 1 — disposition « Diapositive de titre »
+==================================================================
+Titre :
+Atelier Papier Plume : financer une presse numérique grand format
+
+Sous-titre (deux lignes, à la place du numéro) :
+Rendez-vous bancaire du 26 janvier 2027
+<Votre prénom> <VOTRE NOM>, assistant(e) de gestion
+
+==================================================================
+Diapositive 2 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Qui sommes-nous ?
+
+Contenu :
+- Une imprimerie numérique à Stains, créée en 2016
+- Trois activités
+-- Impression pour les entreprises
+-- Objets personnalisés
+-- Grand format
+- 10 salariés
+- 1 000 000 € de chiffre d'affaires en 2025
+
+==================================================================
+Diapositive 3 — disposition « Chiffre clé » (celle que vous créez)
+==================================================================
+Titre :
+Un chiffre d'affaires en hausse de 53 % en trois ans
+
+Graphique : histogramme groupé (colonnes)
+Année   Chiffre d'affaires (k€)
+2022    655
+2023    770
+2024    895
+2025    1000
+
+Commentaire (zone de droite) :
+- +53 % entre 2022 et 2025
+- Croissance chaque année
+- Capacité actuelle atteinte
+
+Notes de l'orateur :
+Nous sous-traitons aujourd'hui tout le grand format : nous gagnons peu sur ces commandes et les délais sont de dix jours.
+
+==================================================================
+Diapositive 4 — disposition « Chiffre clé »
+==================================================================
+Titre :
+Trois activités qui se complètent
+
+Graphique : secteurs
+Activité                                    Part du chiffre d'affaires 2025
+Impression pour les entreprises             45 %
+Objets personnalisés                        30 %
+Grand format                                25 %
+
+Commentaire (zone de droite) :
+- Impression pour les entreprises : l'activité principale
+- Objets personnalisés : des clients fidèles
+- Grand format : des revenus réguliers
+
+==================================================================
+Diapositive 5 — disposition « Titre et contenu », puis SmartArt
+==================================================================
+Titre :
+Le projet : une presse numérique grand format
+
+Contenu (quatre étapes, à transformer en SmartArt) :
+- Mars 2027 : accord de financement
+- Avril 2027 : commande de la presse
+- Mai-juin 2027 : installation et formation
+- Juillet 2027 : mise en service
+
+==================================================================
+Diapositive 6 — disposition « Titre et contenu », avec un tableau
+==================================================================
+Titre :
+Plan de financement : 150 000 € de besoins
+
+Tableau (2 colonnes, 6 lignes) :
+Besoin                                  Montant
+Presse numérique                          30 000 €
+Machine de découpe                        48 000 €
+Logiciels                                 50 000 €
+Formation et stock de papier              22 000 €
+Total                                    150 000 €
+
+==================================================================
+Diapositive 7 (facultative, pour le plaisir) — disposition « Titre seul »
+==================================================================
+Titre :
+Ce que coûte le prêt
+
+Équation à écrire avec Insertion > Équation :
+M = C × t / (1 − (1 + t)^(−n))
+
+Texte sous l'équation (zone de texte) :
+C = 150 000 € empruntés, t = 0,25 % par mois (3,0 % par an), n = 84 mois
+Mensualité : M ≈ 1 982 €
+Coût total du crédit : 84 × M − C ≈ 16 500 €
+
+==================================================================
+Diapositive 8 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Notre demande
+
+Contenu :
+- Un prêt de 150 000 € sur 7 ans
+- Un différé de remboursement de 6 mois
+- Une réponse avant fin février 2027
+
+==================================================================
+Pied de page (Insertion > En-tête/Pied)
+==================================================================
+Atelier Papier Plume — Rendez-vous bancaire

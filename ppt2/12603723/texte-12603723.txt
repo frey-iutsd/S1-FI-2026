@@ -1,0 +1,141 @@
+HOUBLON 93 — RENDEZ-VOUS À LA BANQUE
+Texte de la présentation (PowerPoint 2) — fichier 12603723
+
+Copiez le texte morceau par morceau (un titre, puis son contenu) et collez-le SANS mise en forme
+(clic droit > Options de collage > Conserver uniquement le texte).
+Les lignes qui commencent par « - » sont de niveau 1, celles qui commencent par « -- » de niveau 2 :
+ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer au niveau 2).
+
+==================================================================
+CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
+==================================================================
+Bleu roi        : code hexadécimal 1D4E89   (Rouge 29, Vert 78, Bleu 137)
+Rose framboise  : code hexadécimal D81E5B   (Rouge 216, Vert 30, Bleu 91)
+Bleu glacier    : code hexadécimal A7C7E7   (Rouge 167, Vert 199, Bleu 231)
+Police des titres : Constantia
+Police du texte   : Corbel
+Logo : logo-12603723.png
+
+Cases du thème :
+  Texte/arrière-plan - Sombre 2 et Accentuation 1 : bleu roi
+  Accentuation 2 : rose framboise
+  Accentuation 3 : bleu glacier
+
+==================================================================
+Diapositive 1 — disposition « Diapositive de titre »
+==================================================================
+Titre :
+Houblon 93 : financer une nouvelle salle de brassage
+
+Sous-titre (deux lignes, à la place du numéro) :
+Rendez-vous bancaire du 22 janvier 2027
+<Votre prénom> <VOTRE NOM>, assistant(e) de gestion
+
+==================================================================
+Diapositive 2 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Qui sommes-nous ?
+
+Contenu :
+- Une brasserie artisanale à Saint-Ouen, créée en 2020
+- Trois activités
+-- Bouteilles en magasin
+-- Fûts pour les bars
+-- Visites et dégustations
+- 6 salariés
+- 855 000 € de chiffre d'affaires en 2025
+
+==================================================================
+Diapositive 3 — disposition « Chiffre clé » (celle que vous créez)
+==================================================================
+Titre :
+Un chiffre d'affaires en hausse de 86 % en trois ans
+
+Graphique : histogramme groupé (colonnes)
+Année   Chiffre d'affaires (k€)
+2022    460
+2023    505
+2024    660
+2025    855
+
+Commentaire (zone de droite) :
+- +86 % entre 2022 et 2025
+- Croissance chaque année
+- Capacité actuelle atteinte
+
+Notes de l'orateur :
+Nos cuves sont pleines toute l'année : trois bars nous demandent des fûts que nous ne pouvons pas leur livrer.
+
+==================================================================
+Diapositive 4 — disposition « Chiffre clé »
+==================================================================
+Titre :
+Trois activités qui se complètent
+
+Graphique : secteurs
+Activité                                    Part du chiffre d'affaires 2025
+Bouteilles en magasin                       60 %
+Fûts pour les bars                          25 %
+Visites et dégustations                     15 %
+
+Commentaire (zone de droite) :
+- Bouteilles en magasin : l'activité principale
+- Fûts pour les bars : des clients fidèles
+- Visites et dégustations : des revenus réguliers
+
+==================================================================
+Diapositive 5 — disposition « Titre et contenu », puis SmartArt
+==================================================================
+Titre :
+Le projet : une nouvelle salle de brassage
+
+Contenu (quatre étapes, à transformer en SmartArt) :
+- Janvier 2027 : accord de financement
+- Février 2027 : commande des cuves
+- Mars-avril 2027 : installation
+- Mai 2027 : premier brassin
+
+==================================================================
+Diapositive 6 — disposition « Titre et contenu », avec un tableau
+==================================================================
+Titre :
+Plan de financement : 85 000 € de besoins
+
+Tableau (2 colonnes, 6 lignes) :
+Besoin                                  Montant
+Cuves de fermentation                     14 000 €
+Embouteilleuse                            24 000 €
+Travaux du local                          25 000 €
+Stock de matières premières               22 000 €
+Total                                     85 000 €
+
+==================================================================
+Diapositive 7 (facultative, pour le plaisir) — disposition « Titre seul »
+==================================================================
+Titre :
+Ce que coûte le prêt
+
+Équation à écrire avec Insertion > Équation :
+M = C × t / (1 − (1 + t)^(−n))
+
+Texte sous l'équation (zone de texte) :
+C = 85 000 € empruntés, t = 0,25 % par mois (3,0 % par an), n = 84 mois
+Mensualité : M ≈ 1 123 €
+Coût total du crédit : 84 × M − C ≈ 9 300 €
+
+==================================================================
+Diapositive 8 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Notre demande
+
+Contenu :
+- Un prêt de 85 000 € sur 7 ans
+- Un différé de remboursement de 3 mois
+- Une réponse avant fin février 2027
+
+==================================================================
+Pied de page (Insertion > En-tête/Pied)
+==================================================================
+Houblon 93 — Rendez-vous bancaire

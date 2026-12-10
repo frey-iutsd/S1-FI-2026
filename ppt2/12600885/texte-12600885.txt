@@ -1,0 +1,141 @@
+IMPRIM'EXPRESS — RENDEZ-VOUS À LA BANQUE
+Texte de la présentation (PowerPoint 2) — fichier 12600885
+
+Copiez le texte morceau par morceau (un titre, puis son contenu) et collez-le SANS mise en forme
+(clic droit > Options de collage > Conserver uniquement le texte).
+Les lignes qui commencent par « - » sont de niveau 1, celles qui commencent par « -- » de niveau 2 :
+ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer au niveau 2).
+
+==================================================================
+CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
+==================================================================
+Anthracite  : code hexadécimal 333F48   (Rouge 51, Vert 63, Bleu 72)
+Rouge       : code hexadécimal D7263D   (Rouge 215, Vert 38, Bleu 61)
+Gris perle  : code hexadécimal B8C4CC   (Rouge 184, Vert 196, Bleu 204)
+Police des titres : Century Gothic
+Police du texte   : Candara
+Logo : logo-12600885.png
+
+Cases du thème :
+  Texte/arrière-plan - Sombre 2 et Accentuation 1 : anthracite
+  Accentuation 2 : rouge
+  Accentuation 3 : gris perle
+
+==================================================================
+Diapositive 1 — disposition « Diapositive de titre »
+==================================================================
+Titre :
+Imprim'Express : financer une presse numérique grand format
+
+Sous-titre (deux lignes, à la place du numéro) :
+Rendez-vous bancaire du 12 janvier 2027
+<Votre prénom> <VOTRE NOM>, assistant(e) de gestion
+
+==================================================================
+Diapositive 2 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Qui sommes-nous ?
+
+Contenu :
+- Une imprimerie numérique à Le Blanc-Mesnil, créée en 2013
+- Trois activités
+-- Impression pour les entreprises
+-- Objets personnalisés
+-- Grand format
+- 5 salariés
+- 1 315 000 € de chiffre d'affaires en 2025
+
+==================================================================
+Diapositive 3 — disposition « Chiffre clé » (celle que vous créez)
+==================================================================
+Titre :
+Un chiffre d'affaires en hausse de 78 % en trois ans
+
+Graphique : histogramme groupé (colonnes)
+Année   Chiffre d'affaires (k€)
+2022    740
+2023    855
+2024    1025
+2025    1315
+
+Commentaire (zone de droite) :
+- +78 % entre 2022 et 2025
+- Croissance chaque année
+- Capacité actuelle atteinte
+
+Notes de l'orateur :
+Nous sous-traitons aujourd'hui tout le grand format : nous gagnons peu sur ces commandes et les délais sont de dix jours.
+
+==================================================================
+Diapositive 4 — disposition « Chiffre clé »
+==================================================================
+Titre :
+Trois activités qui se complètent
+
+Graphique : secteurs
+Activité                                    Part du chiffre d'affaires 2025
+Impression pour les entreprises             60 %
+Objets personnalisés                        25 %
+Grand format                                15 %
+
+Commentaire (zone de droite) :
+- Impression pour les entreprises : l'activité principale
+- Objets personnalisés : des clients fidèles
+- Grand format : des revenus réguliers
+
+==================================================================
+Diapositive 5 — disposition « Titre et contenu », puis SmartArt
+==================================================================
+Titre :
+Le projet : une presse numérique grand format
+
+Contenu (quatre étapes, à transformer en SmartArt) :
+- Avril 2027 : accord de financement
+- Mai 2027 : commande de la presse
+- Juin-juillet 2027 : installation et formation
+- Septembre 2027 : mise en service
+
+==================================================================
+Diapositive 6 — disposition « Titre et contenu », avec un tableau
+==================================================================
+Titre :
+Plan de financement : 70 000 € de besoins
+
+Tableau (2 colonnes, 6 lignes) :
+Besoin                                  Montant
+Presse numérique                          22 000 €
+Machine de découpe                        15 000 €
+Logiciels                                 22 000 €
+Formation et stock de papier              11 000 €
+Total                                     70 000 €
+
+==================================================================
+Diapositive 7 (facultative, pour le plaisir) — disposition « Titre seul »
+==================================================================
+Titre :
+Ce que coûte le prêt
+
+Équation à écrire avec Insertion > Équation :
+M = C × t / (1 − (1 + t)^(−n))
+
+Texte sous l'équation (zone de texte) :
+C = 70 000 € empruntés, t = 0,35 % par mois (4,2 % par an), n = 84 mois
+Mensualité : M ≈ 963 €
+Coût total du crédit : 84 × M − C ≈ 10 900 €
+
+==================================================================
+Diapositive 8 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Notre demande
+
+Contenu :
+- Un prêt de 70 000 € sur 7 ans
+- Un différé de remboursement de 3 mois
+- Une réponse avant fin février 2027
+
+==================================================================
+Pied de page (Insertion > En-tête/Pied)
+==================================================================
+Imprim'Express — Rendez-vous bancaire

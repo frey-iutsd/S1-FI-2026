@@ -1,0 +1,141 @@
+REPAR'PHONE — RENDEZ-VOUS À LA BANQUE
+Texte de la présentation (PowerPoint 2) — fichier 12601000
+
+Copiez le texte morceau par morceau (un titre, puis son contenu) et collez-le SANS mise en forme
+(clic droit > Options de collage > Conserver uniquement le texte).
+Les lignes qui commencent par « - » sont de niveau 1, celles qui commencent par « -- » de niveau 2 :
+ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer au niveau 2).
+
+==================================================================
+CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
+==================================================================
+Vert sapin  : code hexadécimal 1E5B4F   (Rouge 30, Vert 91, Bleu 79)
+Orange      : code hexadécimal E07A2F   (Rouge 224, Vert 122, Bleu 47)
+Vert d'eau  : code hexadécimal 8FB8A8   (Rouge 143, Vert 184, Bleu 168)
+Police des titres : Century Gothic
+Police du texte   : Candara
+Logo : logo-12601000.png
+
+Cases du thème :
+  Texte/arrière-plan - Sombre 2 et Accentuation 1 : vert sapin
+  Accentuation 2 : orange
+  Accentuation 3 : vert d'eau
+
+==================================================================
+Diapositive 1 — disposition « Diapositive de titre »
+==================================================================
+Titre :
+Repar'Phone : financer une deuxième boutique
+
+Sous-titre (deux lignes, à la place du numéro) :
+Rendez-vous bancaire du 26 janvier 2027
+<Votre prénom> <VOTRE NOM>, assistant(e) de gestion
+
+==================================================================
+Diapositive 2 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Qui sommes-nous ?
+
+Contenu :
+- Un atelier de réparation de téléphones à Villetaneuse, créé en 2018
+- Trois activités
+-- Réparations
+-- Téléphones reconditionnés
+-- Accessoires
+- 7 salariés
+- 685 000 € de chiffre d'affaires en 2025
+
+==================================================================
+Diapositive 3 — disposition « Chiffre clé » (celle que vous créez)
+==================================================================
+Titre :
+Un chiffre d'affaires en hausse de 80 % en trois ans
+
+Graphique : histogramme groupé (colonnes)
+Année   Chiffre d'affaires (k€)
+2022    380
+2023    450
+2024    540
+2025    685
+
+Commentaire (zone de droite) :
+- +80 % entre 2022 et 2025
+- Croissance chaque année
+- Capacité actuelle atteinte
+
+Notes de l'orateur :
+La boutique actuelle traite plus de quarante réparations par jour : le délai est passé de deux heures à trois jours.
+
+==================================================================
+Diapositive 4 — disposition « Chiffre clé »
+==================================================================
+Titre :
+Trois activités qui se complètent
+
+Graphique : secteurs
+Activité                                    Part du chiffre d'affaires 2025
+Réparations                                 45 %
+Téléphones reconditionnés                   30 %
+Accessoires                                 25 %
+
+Commentaire (zone de droite) :
+- Réparations : l'activité principale
+- Téléphones reconditionnés : des clients fidèles
+- Accessoires : des revenus réguliers
+
+==================================================================
+Diapositive 5 — disposition « Titre et contenu », puis SmartArt
+==================================================================
+Titre :
+Le projet : une deuxième boutique à Bondy
+
+Contenu (quatre étapes, à transformer en SmartArt) :
+- Mars 2027 : accord de financement
+- Avril 2027 : signature du bail
+- Mai-juin 2027 : travaux et recrutement
+- Juillet 2027 : ouverture
+
+==================================================================
+Diapositive 6 — disposition « Titre et contenu », avec un tableau
+==================================================================
+Titre :
+Plan de financement : 180 000 € de besoins
+
+Tableau (2 colonnes, 6 lignes) :
+Besoin                                  Montant
+Travaux de la boutique                    46 000 €
+Outillage et postes de réparation         46 000 €
+Stock de téléphones                       40 000 €
+Trésorerie de démarrage                   48 000 €
+Total                                    180 000 €
+
+==================================================================
+Diapositive 7 (facultative, pour le plaisir) — disposition « Titre seul »
+==================================================================
+Titre :
+Ce que coûte le prêt
+
+Équation à écrire avec Insertion > Équation :
+M = C × t / (1 − (1 + t)^(−n))
+
+Texte sous l'équation (zone de texte) :
+C = 180 000 € empruntés, t = 0,3 % par mois (3,6 % par an), n = 84 mois
+Mensualité : M ≈ 2 427 €
+Coût total du crédit : 84 × M − C ≈ 23 900 €
+
+==================================================================
+Diapositive 8 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Notre demande
+
+Contenu :
+- Un prêt de 180 000 € sur 7 ans
+- Un différé de remboursement de 3 mois
+- Une réponse avant fin février 2027
+
+==================================================================
+Pied de page (Insertion > En-tête/Pied)
+==================================================================
+Repar'Phone — Rendez-vous bancaire

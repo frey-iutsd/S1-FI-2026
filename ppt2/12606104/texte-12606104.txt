@@ -1,0 +1,141 @@
+FOURNIL DES LILAS — RENDEZ-VOUS À LA BANQUE
+Texte de la présentation (PowerPoint 2) — fichier 12606104
+
+Copiez le texte morceau par morceau (un titre, puis son contenu) et collez-le SANS mise en forme
+(clic droit > Options de collage > Conserver uniquement le texte).
+Les lignes qui commencent par « - » sont de niveau 1, celles qui commencent par « -- » de niveau 2 :
+ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer au niveau 2).
+
+==================================================================
+CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
+==================================================================
+Bleu roi        : code hexadécimal 1D4E89   (Rouge 29, Vert 78, Bleu 137)
+Rose framboise  : code hexadécimal D81E5B   (Rouge 216, Vert 30, Bleu 91)
+Bleu glacier    : code hexadécimal A7C7E7   (Rouge 167, Vert 199, Bleu 231)
+Police des titres : Trebuchet MS
+Police du texte   : Tahoma
+Logo : logo-12606104.png
+
+Cases du thème :
+  Texte/arrière-plan - Sombre 2 et Accentuation 1 : bleu roi
+  Accentuation 2 : rose framboise
+  Accentuation 3 : bleu glacier
+
+==================================================================
+Diapositive 1 — disposition « Diapositive de titre »
+==================================================================
+Titre :
+Fournil des Lilas : financer une deuxième boutique
+
+Sous-titre (deux lignes, à la place du numéro) :
+Rendez-vous bancaire du 21 janvier 2027
+<Votre prénom> <VOTRE NOM>, assistant(e) de gestion
+
+==================================================================
+Diapositive 2 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Qui sommes-nous ?
+
+Contenu :
+- Une boulangerie artisanale à Épinay-sur-Seine, créée en 2018
+- Trois activités
+-- Pains et viennoiseries
+-- Pâtisseries
+-- Plateaux pour les entreprises
+- 12 salariés
+- 950 000 € de chiffre d'affaires en 2025
+
+==================================================================
+Diapositive 3 — disposition « Chiffre clé » (celle que vous créez)
+==================================================================
+Titre :
+Un chiffre d'affaires en hausse de 88 % en trois ans
+
+Graphique : histogramme groupé (colonnes)
+Année   Chiffre d'affaires (k€)
+2022    505
+2023    640
+2024    775
+2025    950
+
+Commentaire (zone de droite) :
+- +88 % entre 2022 et 2025
+- Croissance chaque année
+- Capacité actuelle atteinte
+
+Notes de l'orateur :
+La boutique actuelle ne peut plus produire davantage : le four tourne déjà la nuit et le matin, et la file d'attente dépasse souvent vingt minutes le week-end.
+
+==================================================================
+Diapositive 4 — disposition « Chiffre clé »
+==================================================================
+Titre :
+Trois activités qui se complètent
+
+Graphique : secteurs
+Activité                                    Part du chiffre d'affaires 2025
+Pains et viennoiseries                      45 %
+Pâtisseries                                 30 %
+Plateaux pour les entreprises               25 %
+
+Commentaire (zone de droite) :
+- Pains et viennoiseries : l'activité principale
+- Pâtisseries : des clients fidèles
+- Plateaux pour les entreprises : des revenus réguliers
+
+==================================================================
+Diapositive 5 — disposition « Titre et contenu », puis SmartArt
+==================================================================
+Titre :
+Le projet : une deuxième boutique à Pantin
+
+Contenu (quatre étapes, à transformer en SmartArt) :
+- Janvier 2027 : accord de financement
+- Février 2027 : signature du bail
+- Mars-avril 2027 : travaux et recrutement
+- Mai 2027 : ouverture
+
+==================================================================
+Diapositive 6 — disposition « Titre et contenu », avec un tableau
+==================================================================
+Titre :
+Plan de financement : 170 000 € de besoins
+
+Tableau (2 colonnes, 6 lignes) :
+Besoin                                  Montant
+Travaux d'aménagement                     32 000 €
+Four et matériel                          55 000 €
+Vitrines et mobilier                      51 000 €
+Trésorerie de démarrage                   32 000 €
+Total                                    170 000 €
+
+==================================================================
+Diapositive 7 (facultative, pour le plaisir) — disposition « Titre seul »
+==================================================================
+Titre :
+Ce que coûte le prêt
+
+Équation à écrire avec Insertion > Équation :
+M = C × t / (1 − (1 + t)^(−n))
+
+Texte sous l'équation (zone de texte) :
+C = 170 000 € empruntés, t = 0,35 % par mois (4,2 % par an), n = 48 mois
+Mensualité : M ≈ 3 854 €
+Coût total du crédit : 48 × M − C ≈ 15 000 €
+
+==================================================================
+Diapositive 8 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Notre demande
+
+Contenu :
+- Un prêt de 170 000 € sur 4 ans
+- Un différé de remboursement de 6 mois
+- Une réponse avant fin février 2027
+
+==================================================================
+Pied de page (Insertion > En-tête/Pied)
+==================================================================
+Fournil des Lilas — Rendez-vous bancaire

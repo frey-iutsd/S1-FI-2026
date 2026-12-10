@@ -1,0 +1,141 @@
+CLINIQUE DES CANAUX — RENDEZ-VOUS À LA BANQUE
+Texte de la présentation (PowerPoint 2) — fichier 12310744
+
+Copiez le texte morceau par morceau (un titre, puis son contenu) et collez-le SANS mise en forme
+(clic droit > Options de collage > Conserver uniquement le texte).
+Les lignes qui commencent par « - » sont de niveau 1, celles qui commencent par « -- » de niveau 2 :
+ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer au niveau 2).
+
+==================================================================
+CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
+==================================================================
+Bordeaux     : code hexadécimal 7A1F3D   (Rouge 122, Vert 31, Bleu 61)
+Doré         : code hexadécimal D4A017   (Rouge 212, Vert 160, Bleu 23)
+Rose poudré  : code hexadécimal E8B4C0   (Rouge 232, Vert 180, Bleu 192)
+Police des titres : Book Antiqua
+Police du texte   : Franklin Gothic Book
+Logo : logo-12310744.png
+
+Cases du thème :
+  Texte/arrière-plan - Sombre 2 et Accentuation 1 : bordeaux
+  Accentuation 2 : doré
+  Accentuation 3 : rose poudré
+
+==================================================================
+Diapositive 1 — disposition « Diapositive de titre »
+==================================================================
+Titre :
+Clinique des Canaux : financer un bloc chirurgical neuf
+
+Sous-titre (deux lignes, à la place du numéro) :
+Rendez-vous bancaire du 16 janvier 2027
+<Votre prénom> <VOTRE NOM>, assistant(e) de gestion
+
+==================================================================
+Diapositive 2 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Qui sommes-nous ?
+
+Contenu :
+- Une clinique vétérinaire à Noisy-le-Sec, créée en 2018
+- Trois activités
+-- Consultations
+-- Chirurgie
+-- Aliments et accessoires
+- 6 salariés
+- 1 180 000 € de chiffre d'affaires en 2025
+
+==================================================================
+Diapositive 3 — disposition « Chiffre clé » (celle que vous créez)
+==================================================================
+Titre :
+Un chiffre d'affaires en hausse de 44 % en trois ans
+
+Graphique : histogramme groupé (colonnes)
+Année   Chiffre d'affaires (k€)
+2022    820
+2023    900
+2024    1055
+2025    1180
+
+Commentaire (zone de droite) :
+- +44 % entre 2022 et 2025
+- Croissance chaque année
+- Capacité actuelle atteinte
+
+Notes de l'orateur :
+Aujourd'hui, les opérations lourdes sont envoyées dans une autre clinique : nous perdons ce chiffre d'affaires et les clients attendent plus de deux semaines.
+
+==================================================================
+Diapositive 4 — disposition « Chiffre clé »
+==================================================================
+Titre :
+Trois activités qui se complètent
+
+Graphique : secteurs
+Activité                                    Part du chiffre d'affaires 2025
+Consultations                               65 %
+Chirurgie                                   20 %
+Aliments et accessoires                     15 %
+
+Commentaire (zone de droite) :
+- Consultations : l'activité principale
+- Chirurgie : des clients fidèles
+- Aliments et accessoires : des revenus réguliers
+
+==================================================================
+Diapositive 5 — disposition « Titre et contenu », puis SmartArt
+==================================================================
+Titre :
+Le projet : un bloc chirurgical neuf
+
+Contenu (quatre étapes, à transformer en SmartArt) :
+- Février 2027 : accord de financement
+- Mars 2027 : choix des équipements
+- Avril-mai 2027 : travaux du bloc
+- Juin 2027 : première opération
+
+==================================================================
+Diapositive 6 — disposition « Titre et contenu », avec un tableau
+==================================================================
+Titre :
+Plan de financement : 135 000 € de besoins
+
+Tableau (2 colonnes, 6 lignes) :
+Besoin                                  Montant
+Travaux du bloc                           36 000 €
+Table et éclairage opératoires            21 000 €
+Appareil de radiographie                  44 000 €
+Formation de l'équipe                     34 000 €
+Total                                    135 000 €
+
+==================================================================
+Diapositive 7 (facultative, pour le plaisir) — disposition « Titre seul »
+==================================================================
+Titre :
+Ce que coûte le prêt
+
+Équation à écrire avec Insertion > Équation :
+M = C × t / (1 − (1 + t)^(−n))
+
+Texte sous l'équation (zone de texte) :
+C = 135 000 € empruntés, t = 0,3 % par mois (3,6 % par an), n = 60 mois
+Mensualité : M ≈ 2 462 €
+Coût total du crédit : 60 × M − C ≈ 12 700 €
+
+==================================================================
+Diapositive 8 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Notre demande
+
+Contenu :
+- Un prêt de 135 000 € sur 5 ans
+- Un différé de remboursement de 6 mois
+- Une réponse avant fin février 2027
+
+==================================================================
+Pied de page (Insertion > En-tête/Pied)
+==================================================================
+Clinique des Canaux — Rendez-vous bancaire

@@ -1,0 +1,141 @@
+ATELIER ROUAGES — RENDEZ-VOUS À LA BANQUE
+Texte de la présentation (PowerPoint 2) — fichier demo
+
+Copiez le texte morceau par morceau (un titre, puis son contenu) et collez-le SANS mise en forme
+(clic droit > Options de collage > Conserver uniquement le texte).
+Les lignes qui commencent par « - » sont de niveau 1, celles qui commencent par « -- » de niveau 2 :
+ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer au niveau 2).
+
+==================================================================
+CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
+==================================================================
+Vert Rouages    : code hexadécimal 1E5B4F   (Rouge 30, Vert 91, Bleu 79)
+Orange Rouages  : code hexadécimal E07A2F   (Rouge 224, Vert 122, Bleu 47)
+Vert clair      : code hexadécimal 8FB8A8   (Rouge 143, Vert 184, Bleu 168)
+Police des titres : Georgia
+Police du texte   : Segoe UI
+Logo : logo-demo.png
+
+Cases du thème :
+  Texte/arrière-plan - Sombre 2 et Accentuation 1 : vert Rouages
+  Accentuation 2 : orange Rouages
+  Accentuation 3 : vert clair
+
+==================================================================
+Diapositive 1 — disposition « Diapositive de titre »
+==================================================================
+Titre :
+Atelier Rouages : financer un deuxième atelier
+
+Sous-titre (deux lignes, à la place du numéro) :
+Rendez-vous bancaire du 15 janvier 2027
+<Votre prénom> <VOTRE NOM>, assistant(e) de gestion
+
+==================================================================
+Diapositive 2 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Qui sommes-nous ?
+
+Contenu :
+- Un atelier de vélos à Saint-Denis, créé en 2019
+- Trois activités
+-- Vente de vélos reconditionnés
+-- Réparation et entretien
+-- Contrats d'entretien pour les entreprises
+- 9 salariés
+- 790 000 € de chiffre d'affaires en 2025
+
+==================================================================
+Diapositive 3 — disposition « Chiffre clé » (celle que vous créez)
+==================================================================
+Titre :
+Un chiffre d'affaires en hausse de 93 % en trois ans
+
+Graphique : histogramme groupé (colonnes)
+Année   Chiffre d'affaires (k€)
+2022    410
+2023    520
+2024    655
+2025    790
+
+Commentaire (zone de droite) :
+- +93 % entre 2022 et 2025
+- Croissance chaque année
+- Capacité actuelle atteinte
+
+Notes de l'orateur :
+L'atelier de Saint-Denis tourne à pleine capacité : nous refusons des clients chaque semaine au printemps, et le délai de réparation dépasse dix jours.
+
+==================================================================
+Diapositive 4 — disposition « Chiffre clé »
+==================================================================
+Titre :
+Trois activités qui se complètent
+
+Graphique : secteurs
+Activité                                    Part du chiffre d'affaires 2025
+Vente de vélos reconditionnés               55 %
+Réparation et entretien                     30 %
+Contrats d'entretien pour les entreprises   15 %
+
+Commentaire (zone de droite) :
+- Vente de vélos reconditionnés : l'activité principale
+- Réparation et entretien : des clients fidèles
+- Contrats d'entretien pour les entreprises : des revenus réguliers
+
+==================================================================
+Diapositive 5 — disposition « Titre et contenu », puis SmartArt
+==================================================================
+Titre :
+Le projet : un deuxième atelier à Pantin
+
+Contenu (quatre étapes, à transformer en SmartArt) :
+- Janvier 2027 : accord de financement
+- Mars 2027 : signature du bail
+- Avril-mai 2027 : travaux et recrutement
+- Juin 2027 : ouverture
+
+==================================================================
+Diapositive 6 — disposition « Titre et contenu », avec un tableau
+==================================================================
+Titre :
+Plan de financement : 120 000 € de besoins
+
+Tableau (2 colonnes, 6 lignes) :
+Besoin                                  Montant
+Travaux d'aménagement                     48 000 €
+Outillage et machines                     32 000 €
+Stock de vélos                            25 000 €
+Trésorerie de démarrage                   15 000 €
+Total                                    120 000 €
+
+==================================================================
+Diapositive 7 (facultative, pour le plaisir) — disposition « Titre seul »
+==================================================================
+Titre :
+Ce que coûte le prêt
+
+Équation à écrire avec Insertion > Équation :
+M = C × t / (1 − (1 + t)^(−n))
+
+Texte sous l'équation (zone de texte) :
+C = 120 000 € empruntés, t = 0,3 % par mois (3,6 % par an), n = 60 mois
+Mensualité : M ≈ 2 188 €
+Coût total du crédit : 60 × M − C ≈ 11 300 €
+
+==================================================================
+Diapositive 8 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Notre demande
+
+Contenu :
+- Un prêt de 120 000 € sur 5 ans
+- Un différé de remboursement de 3 mois
+- Une réponse avant fin février 2027
+
+==================================================================
+Pied de page (Insertion > En-tête/Pied)
+==================================================================
+Atelier Rouages — Rendez-vous bancaire

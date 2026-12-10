@@ -1,0 +1,141 @@
+ESPACE TREMPLIN — RENDEZ-VOUS À LA BANQUE
+Texte de la présentation (PowerPoint 2) — fichier secours-1
+
+Copiez le texte morceau par morceau (un titre, puis son contenu) et collez-le SANS mise en forme
+(clic droit > Options de collage > Conserver uniquement le texte).
+Les lignes qui commencent par « - » sont de niveau 1, celles qui commencent par « -- » de niveau 2 :
+ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer au niveau 2).
+
+==================================================================
+CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
+==================================================================
+Prune      : code hexadécimal 5B2A4E   (Rouge 91, Vert 42, Bleu 78)
+Vert anis  : code hexadécimal 8DB33A   (Rouge 141, Vert 179, Bleu 58)
+Mauve      : code hexadécimal C9A8C4   (Rouge 201, Vert 168, Bleu 196)
+Police des titres : Trebuchet MS
+Police du texte   : Tahoma
+Logo : logo-secours-1.png
+
+Cases du thème :
+  Texte/arrière-plan - Sombre 2 et Accentuation 1 : prune
+  Accentuation 2 : vert anis
+  Accentuation 3 : mauve
+
+==================================================================
+Diapositive 1 — disposition « Diapositive de titre »
+==================================================================
+Titre :
+Espace Tremplin : financer un deuxième espace
+
+Sous-titre (deux lignes, à la place du numéro) :
+Rendez-vous bancaire du 13 janvier 2027
+<Votre prénom> <VOTRE NOM>, assistant(e) de gestion
+
+==================================================================
+Diapositive 2 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Qui sommes-nous ?
+
+Contenu :
+- Un espace de coworking avec café à Stains, créé en 2019
+- Trois activités
+-- Abonnements
+-- Salles de réunion
+-- Café et restauration
+- 7 salariés
+- 700 000 € de chiffre d'affaires en 2025
+
+==================================================================
+Diapositive 3 — disposition « Chiffre clé » (celle que vous créez)
+==================================================================
+Titre :
+Un chiffre d'affaires en hausse de 92 % en trois ans
+
+Graphique : histogramme groupé (colonnes)
+Année   Chiffre d'affaires (k€)
+2022    365
+2023    470
+2024    600
+2025    700
+
+Commentaire (zone de droite) :
+- +92 % entre 2022 et 2025
+- Croissance chaque année
+- Capacité actuelle atteinte
+
+Notes de l'orateur :
+Le taux d'occupation dépasse 90 % depuis un an : nous avons une liste d'attente de trente indépendants et de quatre petites entreprises.
+
+==================================================================
+Diapositive 4 — disposition « Chiffre clé »
+==================================================================
+Titre :
+Trois activités qui se complètent
+
+Graphique : secteurs
+Activité                                    Part du chiffre d'affaires 2025
+Abonnements                                 40 %
+Salles de réunion                           35 %
+Café et restauration                        25 %
+
+Commentaire (zone de droite) :
+- Abonnements : l'activité principale
+- Salles de réunion : des clients fidèles
+- Café et restauration : des revenus réguliers
+
+==================================================================
+Diapositive 5 — disposition « Titre et contenu », puis SmartArt
+==================================================================
+Titre :
+Le projet : un deuxième espace à Drancy
+
+Contenu (quatre étapes, à transformer en SmartArt) :
+- Février 2027 : accord de financement
+- Mars 2027 : signature du bail
+- Avril-mai 2027 : aménagement des bureaux
+- Juin 2027 : ouverture
+
+==================================================================
+Diapositive 6 — disposition « Titre et contenu », avec un tableau
+==================================================================
+Titre :
+Plan de financement : 185 000 € de besoins
+
+Tableau (2 colonnes, 6 lignes) :
+Besoin                                  Montant
+Aménagement des locaux                    57 000 €
+Mobilier de bureau                        28 000 €
+Matériel informatique et réseau           52 000 €
+Trésorerie de démarrage                   48 000 €
+Total                                    185 000 €
+
+==================================================================
+Diapositive 7 (facultative, pour le plaisir) — disposition « Titre seul »
+==================================================================
+Titre :
+Ce que coûte le prêt
+
+Équation à écrire avec Insertion > Équation :
+M = C × t / (1 − (1 + t)^(−n))
+
+Texte sous l'équation (zone de texte) :
+C = 185 000 € empruntés, t = 0,4 % par mois (4,8 % par an), n = 84 mois
+Mensualité : M ≈ 2 597 €
+Coût total du crédit : 84 × M − C ≈ 33 200 €
+
+==================================================================
+Diapositive 8 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Notre demande
+
+Contenu :
+- Un prêt de 185 000 € sur 7 ans
+- Un différé de remboursement de 6 mois
+- Une réponse avant fin février 2027
+
+==================================================================
+Pied de page (Insertion > En-tête/Pied)
+==================================================================
+Espace Tremplin — Rendez-vous bancaire

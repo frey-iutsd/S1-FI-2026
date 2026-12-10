@@ -1,0 +1,141 @@
+RUCHE & CO — RENDEZ-VOUS À LA BANQUE
+Texte de la présentation (PowerPoint 2) — fichier 12604186
+
+Copiez le texte morceau par morceau (un titre, puis son contenu) et collez-le SANS mise en forme
+(clic droit > Options de collage > Conserver uniquement le texte).
+Les lignes qui commencent par « - » sont de niveau 1, celles qui commencent par « -- » de niveau 2 :
+ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer au niveau 2).
+
+==================================================================
+CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
+==================================================================
+Anthracite  : code hexadécimal 333F48   (Rouge 51, Vert 63, Bleu 72)
+Rouge       : code hexadécimal D7263D   (Rouge 215, Vert 38, Bleu 61)
+Gris perle  : code hexadécimal B8C4CC   (Rouge 184, Vert 196, Bleu 204)
+Police des titres : Trebuchet MS
+Police du texte   : Tahoma
+Logo : logo-12604186.png
+
+Cases du thème :
+  Texte/arrière-plan - Sombre 2 et Accentuation 1 : anthracite
+  Accentuation 2 : rouge
+  Accentuation 3 : gris perle
+
+==================================================================
+Diapositive 1 — disposition « Diapositive de titre »
+==================================================================
+Titre :
+Ruche & Co : financer un deuxième espace
+
+Sous-titre (deux lignes, à la place du numéro) :
+Rendez-vous bancaire du 16 janvier 2027
+<Votre prénom> <VOTRE NOM>, assistant(e) de gestion
+
+==================================================================
+Diapositive 2 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Qui sommes-nous ?
+
+Contenu :
+- Un espace de coworking avec café à Drancy, créé en 2015
+- Trois activités
+-- Abonnements
+-- Salles de réunion
+-- Café et restauration
+- 7 salariés
+- 450 000 € de chiffre d'affaires en 2025
+
+==================================================================
+Diapositive 3 — disposition « Chiffre clé » (celle que vous créez)
+==================================================================
+Titre :
+Un chiffre d'affaires en hausse de 73 % en trois ans
+
+Graphique : histogramme groupé (colonnes)
+Année   Chiffre d'affaires (k€)
+2022    260
+2023    305
+2024    395
+2025    450
+
+Commentaire (zone de droite) :
+- +73 % entre 2022 et 2025
+- Croissance chaque année
+- Capacité actuelle atteinte
+
+Notes de l'orateur :
+Le taux d'occupation dépasse 90 % depuis un an : nous avons une liste d'attente de trente indépendants et de quatre petites entreprises.
+
+==================================================================
+Diapositive 4 — disposition « Chiffre clé »
+==================================================================
+Titre :
+Trois activités qui se complètent
+
+Graphique : secteurs
+Activité                                    Part du chiffre d'affaires 2025
+Abonnements                                 60 %
+Salles de réunion                           25 %
+Café et restauration                        15 %
+
+Commentaire (zone de droite) :
+- Abonnements : l'activité principale
+- Salles de réunion : des clients fidèles
+- Café et restauration : des revenus réguliers
+
+==================================================================
+Diapositive 5 — disposition « Titre et contenu », puis SmartArt
+==================================================================
+Titre :
+Le projet : un deuxième espace à Saint-Denis
+
+Contenu (quatre étapes, à transformer en SmartArt) :
+- Février 2027 : accord de financement
+- Mars 2027 : signature du bail
+- Avril-mai 2027 : aménagement des bureaux
+- Juin 2027 : ouverture
+
+==================================================================
+Diapositive 6 — disposition « Titre et contenu », avec un tableau
+==================================================================
+Titre :
+Plan de financement : 110 000 € de besoins
+
+Tableau (2 colonnes, 6 lignes) :
+Besoin                                  Montant
+Aménagement des locaux                    25 000 €
+Mobilier de bureau                        31 000 €
+Matériel informatique et réseau           24 000 €
+Trésorerie de démarrage                   30 000 €
+Total                                    110 000 €
+
+==================================================================
+Diapositive 7 (facultative, pour le plaisir) — disposition « Titre seul »
+==================================================================
+Titre :
+Ce que coûte le prêt
+
+Équation à écrire avec Insertion > Équation :
+M = C × t / (1 − (1 + t)^(−n))
+
+Texte sous l'équation (zone de texte) :
+C = 110 000 € empruntés, t = 0,3 % par mois (3,6 % par an), n = 60 mois
+Mensualité : M ≈ 2 006 €
+Coût total du crédit : 60 × M − C ≈ 10 400 €
+
+==================================================================
+Diapositive 8 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Notre demande
+
+Contenu :
+- Un prêt de 110 000 € sur 5 ans
+- Un différé de remboursement de 6 mois
+- Une réponse avant fin février 2027
+
+==================================================================
+Pied de page (Insertion > En-tête/Pied)
+==================================================================
+Ruche & Co — Rendez-vous bancaire

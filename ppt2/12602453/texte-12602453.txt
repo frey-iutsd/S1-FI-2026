@@ -1,0 +1,141 @@
+VRAC & VOUS — RENDEZ-VOUS À LA BANQUE
+Texte de la présentation (PowerPoint 2) — fichier 12602453
+
+Copiez le texte morceau par morceau (un titre, puis son contenu) et collez-le SANS mise en forme
+(clic droit > Options de collage > Conserver uniquement le texte).
+Les lignes qui commencent par « - » sont de niveau 1, celles qui commencent par « -- » de niveau 2 :
+ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer au niveau 2).
+
+==================================================================
+CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
+==================================================================
+Vert olive  : code hexadécimal 4F5D2F   (Rouge 79, Vert 93, Bleu 47)
+Terracotta  : code hexadécimal C8553D   (Rouge 200, Vert 85, Bleu 61)
+Beige       : code hexadécimal DDD3B8   (Rouge 221, Vert 211, Bleu 184)
+Police des titres : Rockwell
+Police du texte   : Calibri
+Logo : logo-12602453.png
+
+Cases du thème :
+  Texte/arrière-plan - Sombre 2 et Accentuation 1 : vert olive
+  Accentuation 2 : terracotta
+  Accentuation 3 : beige
+
+==================================================================
+Diapositive 1 — disposition « Diapositive de titre »
+==================================================================
+Titre :
+Vrac & Vous : financer un deuxième magasin
+
+Sous-titre (deux lignes, à la place du numéro) :
+Rendez-vous bancaire du 22 janvier 2027
+<Votre prénom> <VOTRE NOM>, assistant(e) de gestion
+
+==================================================================
+Diapositive 2 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Qui sommes-nous ?
+
+Contenu :
+- Une épicerie bio en vrac à Noisy-le-Sec, créée en 2012
+- Trois activités
+-- Épicerie en vrac
+-- Fruits et légumes
+-- Livraison à domicile
+- 11 salariés
+- 745 000 € de chiffre d'affaires en 2025
+
+==================================================================
+Diapositive 3 — disposition « Chiffre clé » (celle que vous créez)
+==================================================================
+Titre :
+Un chiffre d'affaires en hausse de 60 % en trois ans
+
+Graphique : histogramme groupé (colonnes)
+Année   Chiffre d'affaires (k€)
+2022    465
+2023    515
+2024    575
+2025    745
+
+Commentaire (zone de droite) :
+- +60 % entre 2022 et 2025
+- Croissance chaque année
+- Capacité actuelle atteinte
+
+Notes de l'orateur :
+Un tiers de nos clients habite à plus de vingt minutes : ils nous demandent un magasin plus proche de chez eux.
+
+==================================================================
+Diapositive 4 — disposition « Chiffre clé »
+==================================================================
+Titre :
+Trois activités qui se complètent
+
+Graphique : secteurs
+Activité                                    Part du chiffre d'affaires 2025
+Épicerie en vrac                            50 %
+Fruits et légumes                           30 %
+Livraison à domicile                        20 %
+
+Commentaire (zone de droite) :
+- Épicerie en vrac : l'activité principale
+- Fruits et légumes : des clients fidèles
+- Livraison à domicile : des revenus réguliers
+
+==================================================================
+Diapositive 5 — disposition « Titre et contenu », puis SmartArt
+==================================================================
+Titre :
+Le projet : un deuxième magasin à Bondy
+
+Contenu (quatre étapes, à transformer en SmartArt) :
+- Mars 2027 : accord de financement
+- Avril 2027 : signature du bail
+- Mai-juin 2027 : travaux et recrutement
+- Juillet 2027 : ouverture
+
+==================================================================
+Diapositive 6 — disposition « Titre et contenu », avec un tableau
+==================================================================
+Titre :
+Plan de financement : 125 000 € de besoins
+
+Tableau (2 colonnes, 6 lignes) :
+Besoin                                  Montant
+Travaux du magasin                        46 000 €
+Silos et meubles de vrac                  20 000 €
+Chambre froide                            40 000 €
+Stock de départ                           19 000 €
+Total                                    125 000 €
+
+==================================================================
+Diapositive 7 (facultative, pour le plaisir) — disposition « Titre seul »
+==================================================================
+Titre :
+Ce que coûte le prêt
+
+Équation à écrire avec Insertion > Équation :
+M = C × t / (1 − (1 + t)^(−n))
+
+Texte sous l'équation (zone de texte) :
+C = 125 000 € empruntés, t = 0,35 % par mois (4,2 % par an), n = 48 mois
+Mensualité : M ≈ 2 834 €
+Coût total du crédit : 48 × M − C ≈ 11 000 €
+
+==================================================================
+Diapositive 8 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Notre demande
+
+Contenu :
+- Un prêt de 125 000 € sur 4 ans
+- Un différé de remboursement de 3 mois
+- Une réponse avant fin février 2027
+
+==================================================================
+Pied de page (Insertion > En-tête/Pied)
+==================================================================
+Vrac & Vous — Rendez-vous bancaire

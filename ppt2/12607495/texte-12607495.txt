@@ -1,0 +1,141 @@
+CLINIQUE PATTE BLANCHE — RENDEZ-VOUS À LA BANQUE
+Texte de la présentation (PowerPoint 2) — fichier 12607495
+
+Copiez le texte morceau par morceau (un titre, puis son contenu) et collez-le SANS mise en forme
+(clic droit > Options de collage > Conserver uniquement le texte).
+Les lignes qui commencent par « - » sont de niveau 1, celles qui commencent par « -- » de niveau 2 :
+ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer au niveau 2).
+
+==================================================================
+CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
+==================================================================
+Marine       : code hexadécimal 14213D   (Rouge 20, Vert 33, Bleu 61)
+Orange vif   : code hexadécimal FCA311   (Rouge 252, Vert 163, Bleu 17)
+Gris bleuté  : code hexadécimal A9B8C9   (Rouge 169, Vert 184, Bleu 201)
+Police des titres : Cambria
+Police du texte   : Calibri
+Logo : logo-12607495.png
+
+Cases du thème :
+  Texte/arrière-plan - Sombre 2 et Accentuation 1 : marine
+  Accentuation 2 : orange vif
+  Accentuation 3 : gris bleuté
+
+==================================================================
+Diapositive 1 — disposition « Diapositive de titre »
+==================================================================
+Titre :
+Clinique Patte Blanche : financer un bloc chirurgical neuf
+
+Sous-titre (deux lignes, à la place du numéro) :
+Rendez-vous bancaire du 20 janvier 2027
+<Votre prénom> <VOTRE NOM>, assistant(e) de gestion
+
+==================================================================
+Diapositive 2 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Qui sommes-nous ?
+
+Contenu :
+- Une clinique vétérinaire à Saint-Ouen, créée en 2012
+- Trois activités
+-- Consultations
+-- Chirurgie
+-- Aliments et accessoires
+- 16 salariés
+- 1 675 000 € de chiffre d'affaires en 2025
+
+==================================================================
+Diapositive 3 — disposition « Chiffre clé » (celle que vous créez)
+==================================================================
+Titre :
+Un chiffre d'affaires en hausse de 93 % en trois ans
+
+Graphique : histogramme groupé (colonnes)
+Année   Chiffre d'affaires (k€)
+2022    870
+2023    1145
+2024    1450
+2025    1675
+
+Commentaire (zone de droite) :
+- +93 % entre 2022 et 2025
+- Croissance chaque année
+- Capacité actuelle atteinte
+
+Notes de l'orateur :
+Aujourd'hui, les opérations lourdes sont envoyées dans une autre clinique : nous perdons ce chiffre d'affaires et les clients attendent plus de deux semaines.
+
+==================================================================
+Diapositive 4 — disposition « Chiffre clé »
+==================================================================
+Titre :
+Trois activités qui se complètent
+
+Graphique : secteurs
+Activité                                    Part du chiffre d'affaires 2025
+Consultations                               45 %
+Chirurgie                                   30 %
+Aliments et accessoires                     25 %
+
+Commentaire (zone de droite) :
+- Consultations : l'activité principale
+- Chirurgie : des clients fidèles
+- Aliments et accessoires : des revenus réguliers
+
+==================================================================
+Diapositive 5 — disposition « Titre et contenu », puis SmartArt
+==================================================================
+Titre :
+Le projet : un bloc chirurgical neuf
+
+Contenu (quatre étapes, à transformer en SmartArt) :
+- Janvier 2027 : accord de financement
+- Février 2027 : choix des équipements
+- Mars-avril 2027 : travaux du bloc
+- Mai 2027 : première opération
+
+==================================================================
+Diapositive 6 — disposition « Titre et contenu », avec un tableau
+==================================================================
+Titre :
+Plan de financement : 105 000 € de besoins
+
+Tableau (2 colonnes, 6 lignes) :
+Besoin                                  Montant
+Travaux du bloc                           30 000 €
+Table et éclairage opératoires            21 000 €
+Appareil de radiographie                  27 000 €
+Formation de l'équipe                     27 000 €
+Total                                    105 000 €
+
+==================================================================
+Diapositive 7 (facultative, pour le plaisir) — disposition « Titre seul »
+==================================================================
+Titre :
+Ce que coûte le prêt
+
+Équation à écrire avec Insertion > Équation :
+M = C × t / (1 − (1 + t)^(−n))
+
+Texte sous l'équation (zone de texte) :
+C = 105 000 € empruntés, t = 0,25 % par mois (3,0 % par an), n = 48 mois
+Mensualité : M ≈ 2 324 €
+Coût total du crédit : 48 × M − C ≈ 6 600 €
+
+==================================================================
+Diapositive 8 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Notre demande
+
+Contenu :
+- Un prêt de 105 000 € sur 4 ans
+- Un différé de remboursement de 6 mois
+- Une réponse avant fin février 2027
+
+==================================================================
+Pied de page (Insertion > En-tête/Pied)
+==================================================================
+Clinique Patte Blanche — Rendez-vous bancaire

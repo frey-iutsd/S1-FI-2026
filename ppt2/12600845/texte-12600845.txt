@@ -1,0 +1,141 @@
+CLIC RÉPARE — RENDEZ-VOUS À LA BANQUE
+Texte de la présentation (PowerPoint 2) — fichier 12600845
+
+Copiez le texte morceau par morceau (un titre, puis son contenu) et collez-le SANS mise en forme
+(clic droit > Options de collage > Conserver uniquement le texte).
+Les lignes qui commencent par « - » sont de niveau 1, celles qui commencent par « -- » de niveau 2 :
+ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer au niveau 2).
+
+==================================================================
+CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
+==================================================================
+Bleu canard  : code hexadécimal 0F5257   (Rouge 15, Vert 82, Bleu 87)
+Moutarde     : code hexadécimal D19C1D   (Rouge 209, Vert 156, Bleu 29)
+Menthe       : code hexadécimal 9FD8CB   (Rouge 159, Vert 216, Bleu 203)
+Police des titres : Century Gothic
+Police du texte   : Candara
+Logo : logo-12600845.png
+
+Cases du thème :
+  Texte/arrière-plan - Sombre 2 et Accentuation 1 : bleu canard
+  Accentuation 2 : moutarde
+  Accentuation 3 : menthe
+
+==================================================================
+Diapositive 1 — disposition « Diapositive de titre »
+==================================================================
+Titre :
+Clic Répare : financer une deuxième boutique
+
+Sous-titre (deux lignes, à la place du numéro) :
+Rendez-vous bancaire du 26 janvier 2027
+<Votre prénom> <VOTRE NOM>, assistant(e) de gestion
+
+==================================================================
+Diapositive 2 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Qui sommes-nous ?
+
+Contenu :
+- Un atelier de réparation de téléphones à Rosny-sous-Bois, créé en 2017
+- Trois activités
+-- Réparations
+-- Téléphones reconditionnés
+-- Accessoires
+- 10 salariés
+- 475 000 € de chiffre d'affaires en 2025
+
+==================================================================
+Diapositive 3 — disposition « Chiffre clé » (celle que vous créez)
+==================================================================
+Titre :
+Un chiffre d'affaires en hausse de 56 % en trois ans
+
+Graphique : histogramme groupé (colonnes)
+Année   Chiffre d'affaires (k€)
+2022    305
+2023    335
+2024    410
+2025    475
+
+Commentaire (zone de droite) :
+- +56 % entre 2022 et 2025
+- Croissance chaque année
+- Capacité actuelle atteinte
+
+Notes de l'orateur :
+La boutique actuelle traite plus de quarante réparations par jour : le délai est passé de deux heures à trois jours.
+
+==================================================================
+Diapositive 4 — disposition « Chiffre clé »
+==================================================================
+Titre :
+Trois activités qui se complètent
+
+Graphique : secteurs
+Activité                                    Part du chiffre d'affaires 2025
+Réparations                                 50 %
+Téléphones reconditionnés                   35 %
+Accessoires                                 15 %
+
+Commentaire (zone de droite) :
+- Réparations : l'activité principale
+- Téléphones reconditionnés : des clients fidèles
+- Accessoires : des revenus réguliers
+
+==================================================================
+Diapositive 5 — disposition « Titre et contenu », puis SmartArt
+==================================================================
+Titre :
+Le projet : une deuxième boutique à Saint-Denis
+
+Contenu (quatre étapes, à transformer en SmartArt) :
+- Février 2027 : accord de financement
+- Mars 2027 : signature du bail
+- Avril-mai 2027 : travaux et recrutement
+- Juin 2027 : ouverture
+
+==================================================================
+Diapositive 6 — disposition « Titre et contenu », avec un tableau
+==================================================================
+Titre :
+Plan de financement : 115 000 € de besoins
+
+Tableau (2 colonnes, 6 lignes) :
+Besoin                                  Montant
+Travaux de la boutique                    42 000 €
+Outillage et postes de réparation         21 000 €
+Stock de téléphones                       22 000 €
+Trésorerie de démarrage                   30 000 €
+Total                                    115 000 €
+
+==================================================================
+Diapositive 7 (facultative, pour le plaisir) — disposition « Titre seul »
+==================================================================
+Titre :
+Ce que coûte le prêt
+
+Équation à écrire avec Insertion > Équation :
+M = C × t / (1 − (1 + t)^(−n))
+
+Texte sous l'équation (zone de texte) :
+C = 115 000 € empruntés, t = 0,35 % par mois (4,2 % par an), n = 60 mois
+Mensualité : M ≈ 2 128 €
+Coût total du crédit : 60 × M − C ≈ 12 700 €
+
+==================================================================
+Diapositive 8 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Notre demande
+
+Contenu :
+- Un prêt de 115 000 € sur 5 ans
+- Un différé de remboursement de 3 mois
+- Une réponse avant fin février 2027
+
+==================================================================
+Pied de page (Insertion > En-tête/Pied)
+==================================================================
+Clic Répare — Rendez-vous bancaire

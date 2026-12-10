@@ -1,0 +1,141 @@
+LE QUAI DES IDÉES — RENDEZ-VOUS À LA BANQUE
+Texte de la présentation (PowerPoint 2) — fichier 12603134
+
+Copiez le texte morceau par morceau (un titre, puis son contenu) et collez-le SANS mise en forme
+(clic droit > Options de collage > Conserver uniquement le texte).
+Les lignes qui commencent par « - » sont de niveau 1, celles qui commencent par « -- » de niveau 2 :
+ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer au niveau 2).
+
+==================================================================
+CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
+==================================================================
+Violet   : code hexadécimal 4B2E83   (Rouge 75, Vert 46, Bleu 131)
+Jaune    : code hexadécimal F2B705   (Rouge 242, Vert 183, Bleu 5)
+Lavande  : code hexadécimal B9A7D9   (Rouge 185, Vert 167, Bleu 217)
+Police des titres : Trebuchet MS
+Police du texte   : Tahoma
+Logo : logo-12603134.png
+
+Cases du thème :
+  Texte/arrière-plan - Sombre 2 et Accentuation 1 : violet
+  Accentuation 2 : jaune
+  Accentuation 3 : lavande
+
+==================================================================
+Diapositive 1 — disposition « Diapositive de titre »
+==================================================================
+Titre :
+Le Quai des Idées : financer un deuxième espace
+
+Sous-titre (deux lignes, à la place du numéro) :
+Rendez-vous bancaire du 18 janvier 2027
+<Votre prénom> <VOTRE NOM>, assistant(e) de gestion
+
+==================================================================
+Diapositive 2 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Qui sommes-nous ?
+
+Contenu :
+- Un espace de coworking avec café à Le Blanc-Mesnil, créé en 2017
+- Trois activités
+-- Abonnements
+-- Salles de réunion
+-- Café et restauration
+- 9 salariés
+- 690 000 € de chiffre d'affaires en 2025
+
+==================================================================
+Diapositive 3 — disposition « Chiffre clé » (celle que vous créez)
+==================================================================
+Titre :
+Un chiffre d'affaires en hausse de 70 % en trois ans
+
+Graphique : histogramme groupé (colonnes)
+Année   Chiffre d'affaires (k€)
+2022    405
+2023    475
+2024    560
+2025    690
+
+Commentaire (zone de droite) :
+- +70 % entre 2022 et 2025
+- Croissance chaque année
+- Capacité actuelle atteinte
+
+Notes de l'orateur :
+Le taux d'occupation dépasse 90 % depuis un an : nous avons une liste d'attente de trente indépendants et de quatre petites entreprises.
+
+==================================================================
+Diapositive 4 — disposition « Chiffre clé »
+==================================================================
+Titre :
+Trois activités qui se complètent
+
+Graphique : secteurs
+Activité                                    Part du chiffre d'affaires 2025
+Abonnements                                 60 %
+Salles de réunion                           25 %
+Café et restauration                        15 %
+
+Commentaire (zone de droite) :
+- Abonnements : l'activité principale
+- Salles de réunion : des clients fidèles
+- Café et restauration : des revenus réguliers
+
+==================================================================
+Diapositive 5 — disposition « Titre et contenu », puis SmartArt
+==================================================================
+Titre :
+Le projet : un deuxième espace à Noisy-le-Sec
+
+Contenu (quatre étapes, à transformer en SmartArt) :
+- Avril 2027 : accord de financement
+- Mai 2027 : signature du bail
+- Juin-juillet 2027 : aménagement des bureaux
+- Septembre 2027 : ouverture
+
+==================================================================
+Diapositive 6 — disposition « Titre et contenu », avec un tableau
+==================================================================
+Titre :
+Plan de financement : 95 000 € de besoins
+
+Tableau (2 colonnes, 6 lignes) :
+Besoin                                  Montant
+Aménagement des locaux                    28 000 €
+Mobilier de bureau                        31 000 €
+Matériel informatique et réseau           17 000 €
+Trésorerie de démarrage                   19 000 €
+Total                                     95 000 €
+
+==================================================================
+Diapositive 7 (facultative, pour le plaisir) — disposition « Titre seul »
+==================================================================
+Titre :
+Ce que coûte le prêt
+
+Équation à écrire avec Insertion > Équation :
+M = C × t / (1 − (1 + t)^(−n))
+
+Texte sous l'équation (zone de texte) :
+C = 95 000 € empruntés, t = 0,3 % par mois (3,6 % par an), n = 60 mois
+Mensualité : M ≈ 1 732 €
+Coût total du crédit : 60 × M − C ≈ 8 900 €
+
+==================================================================
+Diapositive 8 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Notre demande
+
+Contenu :
+- Un prêt de 95 000 € sur 5 ans
+- Un différé de remboursement de 3 mois
+- Une réponse avant fin février 2027
+
+==================================================================
+Pied de page (Insertion > En-tête/Pied)
+==================================================================
+Le Quai des Idées — Rendez-vous bancaire

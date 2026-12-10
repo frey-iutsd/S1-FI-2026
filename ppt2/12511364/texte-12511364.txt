@@ -1,0 +1,141 @@
+LA PRISE — RENDEZ-VOUS À LA BANQUE
+Texte de la présentation (PowerPoint 2) — fichier 12511364
+
+Copiez le texte morceau par morceau (un titre, puis son contenu) et collez-le SANS mise en forme
+(clic droit > Options de collage > Conserver uniquement le texte).
+Les lignes qui commencent par « - » sont de niveau 1, celles qui commencent par « -- » de niveau 2 :
+ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer au niveau 2).
+
+==================================================================
+CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
+==================================================================
+Marine       : code hexadécimal 14213D   (Rouge 20, Vert 33, Bleu 61)
+Orange vif   : code hexadécimal FCA311   (Rouge 252, Vert 163, Bleu 17)
+Gris bleuté  : code hexadécimal A9B8C9   (Rouge 169, Vert 184, Bleu 201)
+Police des titres : Palatino Linotype
+Police du texte   : Verdana
+Logo : logo-12511364.png
+
+Cases du thème :
+  Texte/arrière-plan - Sombre 2 et Accentuation 1 : marine
+  Accentuation 2 : orange vif
+  Accentuation 3 : gris bleuté
+
+==================================================================
+Diapositive 1 — disposition « Diapositive de titre »
+==================================================================
+Titre :
+La Prise : financer l'extension de la salle
+
+Sous-titre (deux lignes, à la place du numéro) :
+Rendez-vous bancaire du 20 janvier 2027
+<Votre prénom> <VOTRE NOM>, assistant(e) de gestion
+
+==================================================================
+Diapositive 2 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Qui sommes-nous ?
+
+Contenu :
+- Une salle d'escalade de bloc à Drancy, créée en 2020
+- Trois activités
+-- Entrées à la séance
+-- Abonnements
+-- Cours et stages
+- 10 salariés
+- 1 175 000 € de chiffre d'affaires en 2025
+
+==================================================================
+Diapositive 3 — disposition « Chiffre clé » (celle que vous créez)
+==================================================================
+Titre :
+Un chiffre d'affaires en hausse de 97 % en trois ans
+
+Graphique : histogramme groupé (colonnes)
+Année   Chiffre d'affaires (k€)
+2022    595
+2023    740
+2024    970
+2025    1175
+
+Commentaire (zone de droite) :
+- +97 % entre 2022 et 2025
+- Croissance chaque année
+- Capacité actuelle atteinte
+
+Notes de l'orateur :
+Le soir, la salle est pleine dès 18 h : les grimpeurs attendent pour accéder aux murs et certains se désabonnent.
+
+==================================================================
+Diapositive 4 — disposition « Chiffre clé »
+==================================================================
+Titre :
+Trois activités qui se complètent
+
+Graphique : secteurs
+Activité                                    Part du chiffre d'affaires 2025
+Entrées à la séance                         60 %
+Abonnements                                 25 %
+Cours et stages                             15 %
+
+Commentaire (zone de droite) :
+- Entrées à la séance : l'activité principale
+- Abonnements : des clients fidèles
+- Cours et stages : des revenus réguliers
+
+==================================================================
+Diapositive 5 — disposition « Titre et contenu », puis SmartArt
+==================================================================
+Titre :
+Le projet : l'extension de la salle
+
+Contenu (quatre étapes, à transformer en SmartArt) :
+- Avril 2027 : accord de financement
+- Mai 2027 : permis et plans
+- Juin-juillet 2027 : construction des murs
+- Septembre 2027 : réouverture
+
+==================================================================
+Diapositive 6 — disposition « Titre et contenu », avec un tableau
+==================================================================
+Titre :
+Plan de financement : 180 000 € de besoins
+
+Tableau (2 colonnes, 6 lignes) :
+Besoin                                  Montant
+Construction des murs                     42 000 €
+Tapis de réception                        51 000 €
+Vestiaires et douches                     31 000 €
+Trésorerie                                56 000 €
+Total                                    180 000 €
+
+==================================================================
+Diapositive 7 (facultative, pour le plaisir) — disposition « Titre seul »
+==================================================================
+Titre :
+Ce que coûte le prêt
+
+Équation à écrire avec Insertion > Équation :
+M = C × t / (1 − (1 + t)^(−n))
+
+Texte sous l'équation (zone de texte) :
+C = 180 000 € empruntés, t = 0,3 % par mois (3,6 % par an), n = 48 mois
+Mensualité : M ≈ 4 032 €
+Coût total du crédit : 48 × M − C ≈ 13 500 €
+
+==================================================================
+Diapositive 8 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Notre demande
+
+Contenu :
+- Un prêt de 180 000 € sur 4 ans
+- Un différé de remboursement de 6 mois
+- Une réponse avant fin février 2027
+
+==================================================================
+Pied de page (Insertion > En-tête/Pied)
+==================================================================
+La Prise — Rendez-vous bancaire

@@ -1,0 +1,141 @@
+LES LUCIOLES — RENDEZ-VOUS À LA BANQUE
+Texte de la présentation (PowerPoint 2) — fichier 12600601
+
+Copiez le texte morceau par morceau (un titre, puis son contenu) et collez-le SANS mise en forme
+(clic droit > Options de collage > Conserver uniquement le texte).
+Les lignes qui commencent par « - » sont de niveau 1, celles qui commencent par « -- » de niveau 2 :
+ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer au niveau 2).
+
+==================================================================
+CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
+==================================================================
+Bordeaux     : code hexadécimal 7A1F3D   (Rouge 122, Vert 31, Bleu 61)
+Doré         : code hexadécimal D4A017   (Rouge 212, Vert 160, Bleu 23)
+Rose poudré  : code hexadécimal E8B4C0   (Rouge 232, Vert 180, Bleu 192)
+Police des titres : Rockwell
+Police du texte   : Calibri
+Logo : logo-12600601.png
+
+Cases du thème :
+  Texte/arrière-plan - Sombre 2 et Accentuation 1 : bordeaux
+  Accentuation 2 : doré
+  Accentuation 3 : rose poudré
+
+==================================================================
+Diapositive 1 — disposition « Diapositive de titre »
+==================================================================
+Titre :
+Les Lucioles : financer une deuxième micro-crèche
+
+Sous-titre (deux lignes, à la place du numéro) :
+Rendez-vous bancaire du 21 janvier 2027
+<Votre prénom> <VOTRE NOM>, assistant(e) de gestion
+
+==================================================================
+Diapositive 2 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Qui sommes-nous ?
+
+Contenu :
+- Une micro-crèche à Aubervilliers, créée en 2018
+- Trois activités
+-- Accueil à temps plein
+-- Accueil à temps partiel
+-- Places réservées par les entreprises
+- 16 salariés
+- 850 000 € de chiffre d'affaires en 2025
+
+==================================================================
+Diapositive 3 — disposition « Chiffre clé » (celle que vous créez)
+==================================================================
+Titre :
+Un chiffre d'affaires en hausse de 65 % en trois ans
+
+Graphique : histogramme groupé (colonnes)
+Année   Chiffre d'affaires (k€)
+2022    515
+2023    560
+2024    710
+2025    850
+
+Commentaire (zone de droite) :
+- +65 % entre 2022 et 2025
+- Croissance chaque année
+- Capacité actuelle atteinte
+
+Notes de l'orateur :
+Nous avons plus de soixante familles sur liste d'attente, pour douze places : la demande est très forte dans le quartier.
+
+==================================================================
+Diapositive 4 — disposition « Chiffre clé »
+==================================================================
+Titre :
+Trois activités qui se complètent
+
+Graphique : secteurs
+Activité                                    Part du chiffre d'affaires 2025
+Accueil à temps plein                       60 %
+Accueil à temps partiel                     25 %
+Places réservées par les entreprises        15 %
+
+Commentaire (zone de droite) :
+- Accueil à temps plein : l'activité principale
+- Accueil à temps partiel : des clients fidèles
+- Places réservées par les entreprises : des revenus réguliers
+
+==================================================================
+Diapositive 5 — disposition « Titre et contenu », puis SmartArt
+==================================================================
+Titre :
+Le projet : une deuxième micro-crèche à Saint-Denis
+
+Contenu (quatre étapes, à transformer en SmartArt) :
+- Mars 2027 : accord de financement
+- Avril 2027 : agrément de la PMI
+- Mai-juin 2027 : travaux et recrutement
+- Juillet 2027 : ouverture
+
+==================================================================
+Diapositive 6 — disposition « Titre et contenu », avec un tableau
+==================================================================
+Titre :
+Plan de financement : 160 000 € de besoins
+
+Tableau (2 colonnes, 6 lignes) :
+Besoin                                  Montant
+Travaux d'aménagement                     38 000 €
+Mobilier et jeux                          41 000 €
+Cuisine et sanitaires                     22 000 €
+Trésorerie de démarrage                   59 000 €
+Total                                    160 000 €
+
+==================================================================
+Diapositive 7 (facultative, pour le plaisir) — disposition « Titre seul »
+==================================================================
+Titre :
+Ce que coûte le prêt
+
+Équation à écrire avec Insertion > Équation :
+M = C × t / (1 − (1 + t)^(−n))
+
+Texte sous l'équation (zone de texte) :
+C = 160 000 € empruntés, t = 0,35 % par mois (4,2 % par an), n = 48 mois
+Mensualité : M ≈ 3 627 €
+Coût total du crédit : 48 × M − C ≈ 14 100 €
+
+==================================================================
+Diapositive 8 — disposition « Titre et contenu »
+==================================================================
+Titre :
+Notre demande
+
+Contenu :
+- Un prêt de 160 000 € sur 4 ans
+- Un différé de remboursement de 3 mois
+- Une réponse avant fin février 2027
+
+==================================================================
+Pied de page (Insertion > En-tête/Pied)
+==================================================================
+Les Lucioles — Rendez-vous bancaire
