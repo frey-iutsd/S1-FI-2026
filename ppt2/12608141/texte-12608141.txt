@@ -16,7 +16,7 @@ Police des titres : Rockwell
 Police du texte   : Calibri
 Logo : logo-12608141.png
 
-Cases du thème :
+Couleurs du thème à remplacer :
   Texte/arrière-plan - Sombre 2 et Accentuation 1 : prune
   Accentuation 2 : vert anis
   Accentuation 3 : mauve

@@ -16,7 +16,7 @@ Police des titres : Palatino Linotype
 Police du texte   : Verdana
 Logo : logo-12603784.png
 
-Cases du thème :
+Couleurs du thème à remplacer :
   Texte/arrière-plan - Sombre 2 et Accentuation 1 : chocolat
   Accentuation 2 : vert émeraude
   Accentuation 3 : crème

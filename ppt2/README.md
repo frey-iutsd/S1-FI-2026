@@ -5,4 +5,4 @@
 - Votre numéro n'est pas dans la liste : levez la main (ou écrivez à l'enseignant sur Teams).
 - `demo/` : l'entreprise de la démonstration (*Atelier Rouages*).
 
-Remise : Teams → Devoirs → **ppt2** → `NOM_Prenom_ppt2.pptx` et `NOM_Prenom_ppt2.pdf`, avant le **dimanche 13 décembre, 23 h 59**. Seul compte le travail fait dans votre fichier de départ, dans PowerPoint.
+Remise : Teams → Devoirs → **ppt2** → `ppt2-<numéro>.pptx` et `ppt2-<numéro>.pdf` (sans les renommer), avant le **dimanche 13 décembre, 23 h 59**. Seul compte le travail fait dans votre fichier de départ, dans PowerPoint.

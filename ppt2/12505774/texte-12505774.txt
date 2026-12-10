@@ -16,7 +16,7 @@ Police des titres : Cambria
 Police du texte   : Calibri
 Logo : logo-12505774.png
 
-Cases du thème :
+Couleurs du thème à remplacer :
   Texte/arrière-plan - Sombre 2 et Accentuation 1 : brun
   Accentuation 2 : turquoise
   Accentuation 3 : sable

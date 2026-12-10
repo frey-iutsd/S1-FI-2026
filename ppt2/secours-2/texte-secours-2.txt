@@ -16,7 +16,7 @@ Police des titres : Century Gothic
 Police du texte   : Candara
 Logo : logo-secours-2.png
 
-Cases du thème :
+Couleurs du thème à remplacer :
   Texte/arrière-plan - Sombre 2 et Accentuation 1 : vert olive
   Accentuation 2 : terracotta
   Accentuation 3 : beige

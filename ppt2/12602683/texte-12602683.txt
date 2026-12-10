@@ -16,7 +16,7 @@ Police des titres : Constantia
 Police du texte   : Corbel
 Logo : logo-12602683.png
 
-Cases du thème :
+Couleurs du thème à remplacer :
   Texte/arrière-plan - Sombre 2 et Accentuation 1 : bordeaux
   Accentuation 2 : doré
   Accentuation 3 : rose poudré

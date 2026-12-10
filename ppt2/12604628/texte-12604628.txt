@@ -16,7 +16,7 @@ Police des titres : Trebuchet MS
 Police du texte   : Tahoma
 Logo : logo-12604628.png
 
-Cases du thème :
+Couleurs du thème à remplacer :
   Texte/arrière-plan - Sombre 2 et Accentuation 1 : marine
   Accentuation 2 : orange vif
   Accentuation 3 : gris bleuté

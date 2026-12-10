@@ -16,7 +16,7 @@ Police des titres : Book Antiqua
 Police du texte   : Franklin Gothic Book
 Logo : logo-12605963.png
 
-Cases du thème :
+Couleurs du thème à remplacer :
   Texte/arrière-plan - Sombre 2 et Accentuation 1 : vert sapin
   Accentuation 2 : orange
   Accentuation 3 : vert d'eau
