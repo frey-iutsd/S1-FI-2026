@@ -9,17 +9,15 @@ ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer
 ==================================================================
 CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
 ==================================================================
-Anthracite  : Rouge 51, Vert 63, Bleu 72
-Rouge       : Rouge 215, Vert 38, Bleu 61
-Gris perle  : Rouge 184, Vert 196, Bleu 204
+Couleurs du thème (Masque des diapositives > Couleurs > Personnaliser les couleurs) :
+  Texte/arrière-plan - Sombre 2 : Rouge 51, Vert 63, Bleu 72
+  Accentuation 1                : Rouge 51, Vert 63, Bleu 72
+  Accentuation 2                : Rouge 215, Vert 38, Bleu 61
+  Accentuation 3                : Rouge 184, Vert 196, Bleu 204
+
 Police des titres : Palatino Linotype
 Police du texte   : Verdana
 Logo : logo-12601698.png
-
-Couleurs du thème à remplacer :
-  Texte/arrière-plan - Sombre 2 et Accentuation 1 : anthracite
-  Accentuation 2 : rouge
-  Accentuation 3 : gris perle
 
 ==================================================================
 Diapositive 1 — disposition « Diapositive de titre »

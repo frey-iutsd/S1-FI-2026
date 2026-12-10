@@ -9,17 +9,15 @@ ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer
 ==================================================================
 CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
 ==================================================================
-Brun       : Rouge 92, Vert 58, Bleu 33
-Turquoise  : Rouge 27, Vert 153, Bleu 139
-Sable      : Rouge 217, Vert 195, Bleu 160
+Couleurs du thème (Masque des diapositives > Couleurs > Personnaliser les couleurs) :
+  Texte/arrière-plan - Sombre 2 : Rouge 92, Vert 58, Bleu 33
+  Accentuation 1                : Rouge 92, Vert 58, Bleu 33
+  Accentuation 2                : Rouge 27, Vert 153, Bleu 139
+  Accentuation 3                : Rouge 217, Vert 195, Bleu 160
+
 Police des titres : Constantia
 Police du texte   : Corbel
 Logo : logo-12604464.png
-
-Couleurs du thème à remplacer :
-  Texte/arrière-plan - Sombre 2 et Accentuation 1 : brun
-  Accentuation 2 : turquoise
-  Accentuation 3 : sable
 
 ==================================================================
 Diapositive 1 — disposition « Diapositive de titre »
