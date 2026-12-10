@@ -9,6 +9,8 @@ ne copiez pas les tirets, PowerPoint ajoute les puces lui-même (Tab pour passer
 ==================================================================
 CHARTE GRAPHIQUE (à régler dans le masque, pas sur chaque diapositive)
 ==================================================================
+Nom de l'entreprise : Fournil Saint-Jean
+
 Couleurs du thème (Masque des diapositives > Couleurs > Personnaliser les couleurs) :
   Texte/arrière-plan - Sombre 2 : Rouge 31, Vert 58, Bleu 95
   Accentuation 1                : Rouge 31, Vert 58, Bleu 95
