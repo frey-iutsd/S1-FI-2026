@@ -1,21 +1,27 @@
 LES LUCIOLES — RÉUNION D'ÉQUIPE
 PowerPoint 3 — fichier 12600601
 
-Vos réglages (ils sont différents pour chaque étudiant) :
+Vos réglages (ils sont différents pour chaque étudiant) :
 
-  Hauteur des trois images (« Nos trois activités ») : 4 cm
-  Transition, sur toutes les diapositives      : Pousser
-  Animation de la liste (« Nos objectifs pour 2027 ») : Apparaître
+  Hauteur des trois images (« Nos trois activités ») : 4 cm
+  Transition, sur toutes les diapositives : Pousser
+  Animation de la liste (« Nos objectifs pour 2027 ») : Apparaître
 
-Sections (dans cet ordre) :
-  Introduction : « Les Lucioles — réunion d'équipe », « Ordre du jour »
-  Bilan 2026 : « 2026 en bref », « Chiffres provisoires (ne pas présenter) », « Nos trois activités », « Le projet : une deuxième micro-crèche »
-  Perspectives 2027 : « Nos objectifs pour 2027 », « Merci de votre attention »
+Sections (dans cet ordre) :
+  Introduction : « Les Lucioles — réunion d'équipe », « Ordre du jour »
+  Bilan 2026 : « 2026 en bref », « Chiffres provisoires (ne pas présenter) », « Nos trois activités », « Le projet : une deuxième micro-crèche »
+  Perspectives 2027 : « Nos objectifs pour 2027 », « Merci de votre attention »
 
-Notes de l'orateur (copiez chaque texte dans la zone de notes de la diapositive indiquée) :
+Notes de l'orateur (copiez chaque texte dans la zone de notes de la diapositive indiquée) :
 
-  Diapositive « 2026 en bref » :
-Rappeler que le chiffre d'affaires 2026 atteint 950 000 €, contre 850 000 € en 2025. Remercier toute l'équipe.
+  Diapositive « 2026 en bref » :
+Rappeler que le chiffre d'affaires 2026 atteint 950 000 €, contre 850 000 € en 2025. Remercier toute l'équipe.
 
-  Diapositive « Nos objectifs pour 2027 » :
-Présenter les objectifs un par un, au clic. Insister sur le premier : 1 070 000 € de chiffre d'affaires en 2027.
+  Diapositive « Nos objectifs pour 2027 » :
+Présenter les objectifs un par un, au clic. Insister sur le premier : 1 070 000 € de chiffre d'affaires en 2027.
+
+Bonus — formule du taux de croissance (exercice 12), en milliers d'euros :
+  CA 2026 = 950   CA 2025 = 850   taux ≈ 11,8 %
+  Case du haut de la fraction : 950 − 850
+  Case du bas de la fraction : 850
+  Après la fraction : ≈ 11,8 %

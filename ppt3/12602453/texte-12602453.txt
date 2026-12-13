@@ -1,21 +1,27 @@
 VRAC & VOUS — RÉUNION D'ÉQUIPE
 PowerPoint 3 — fichier 12602453
 
-Vos réglages (ils sont différents pour chaque étudiant) :
+Vos réglages (ils sont différents pour chaque étudiant) :
 
-  Hauteur des trois images (« Nos trois activités ») : 5 cm
-  Transition, sur toutes les diapositives      : Couvrir
-  Animation de la liste (« Nos objectifs pour 2027 ») : Apparaître
+  Hauteur des trois images (« Nos trois activités ») : 5 cm
+  Transition, sur toutes les diapositives : Couvrir
+  Animation de la liste (« Nos objectifs pour 2027 ») : Apparaître
 
-Sections (dans cet ordre) :
-  Introduction : « Vrac & Vous — réunion d'équipe », « Ordre du jour »
-  Bilan 2026 : « 2026 en bref », « Chiffres provisoires (ne pas présenter) », « Nos trois activités », « Le projet : un deuxième magasin »
-  Perspectives 2027 : « Nos objectifs pour 2027 », « Merci de votre attention »
+Sections (dans cet ordre) :
+  Introduction : « Vrac & Vous — réunion d'équipe », « Ordre du jour »
+  Bilan 2026 : « 2026 en bref », « Chiffres provisoires (ne pas présenter) », « Nos trois activités », « Le projet : un deuxième magasin »
+  Perspectives 2027 : « Nos objectifs pour 2027 », « Merci de votre attention »
 
-Notes de l'orateur (copiez chaque texte dans la zone de notes de la diapositive indiquée) :
+Notes de l'orateur (copiez chaque texte dans la zone de notes de la diapositive indiquée) :
 
-  Diapositive « 2026 en bref » :
-Rappeler que le chiffre d'affaires 2026 atteint 815 000 €, contre 745 000 € en 2025. Remercier toute l'équipe.
+  Diapositive « 2026 en bref » :
+Rappeler que le chiffre d'affaires 2026 atteint 815 000 €, contre 745 000 € en 2025. Remercier toute l'équipe.
 
-  Diapositive « Nos objectifs pour 2027 » :
-Présenter les objectifs un par un, au clic. Insister sur le premier : 955 000 € de chiffre d'affaires en 2027.
+  Diapositive « Nos objectifs pour 2027 » :
+Présenter les objectifs un par un, au clic. Insister sur le premier : 955 000 € de chiffre d'affaires en 2027.
+
+Bonus — formule du taux de croissance (exercice 12), en milliers d'euros :
+  CA 2026 = 815   CA 2025 = 745   taux ≈ 9,4 %
+  Case du haut de la fraction : 815 − 745
+  Case du bas de la fraction : 745
+  Après la fraction : ≈ 9,4 %
