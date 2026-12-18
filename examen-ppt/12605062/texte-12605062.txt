@@ -1,0 +1,29 @@
+HABITAT PLAINE — PRÉSENTATION D'ACCUEIL DES NOUVEAUX SALARIÉS
+Contrôle PowerPoint — version F — fichier 12605062
+
+VOS RÉGLAGES (ils sont différents pour chaque étudiant)
+
+  Tableau « Nos chiffres clés » (3 colonnes, 4 lignes) :
+      Indicateur              | 2025       | 2026
+      Chiffre d'affaires (k€) | 680        | 720
+      Salariés                | 12         | 16
+      Clients                 | 800        | 970
+
+  Hauteur des quatre images (« Notre équipe ») : 4 cm
+
+  Animation de la liste (« Votre première semaine ») : Balayer, À partir du haut
+
+  Transition, sur toutes les diapositives : Balayer, durée 2,00 s
+
+  Masque des diapositives :
+      police des titres : Verdana
+      couleur des titres : Rouge 15, Vert 82, Bleu 87
+      logo : logo-12605062.png, largeur 4 cm, en bas à gauche
+
+NOTES DE L'ORATEUR (copiez chaque texte dans la zone de notes de la diapositive indiquée)
+
+  Diapositive « Qui sommes-nous ? » :
+Rappeler que l'entreprise a été créée en 2015 et qu'elle compte aujourd'hui 16 salariés. Faire un tour de table des nouveaux arrivants.
+
+  Diapositive « Contacts utiles » :
+Insister sur le numéro de l'accueil, 01 43 18 55 73 : c'est lui qu'il faut appeler en cas d'absence, avant 9 h 30.

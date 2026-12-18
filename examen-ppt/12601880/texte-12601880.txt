@@ -1,0 +1,29 @@
+LE CELLIER DIONYSIEN — PRÉSENTATION D'ACCUEIL DES NOUVEAUX SALARIÉS
+Contrôle PowerPoint — version F — fichier 12601880
+
+VOS RÉGLAGES (ils sont différents pour chaque étudiant)
+
+  Tableau « Nos chiffres clés » (3 colonnes, 4 lignes) :
+      Indicateur              | 2025       | 2026
+      Chiffre d'affaires (k€) | 400        | 446
+      Salariés                | 6          | 7
+      Clients                 | 570        | 620
+
+  Hauteur des quatre images (« Notre équipe ») : 4,5 cm
+
+  Animation de la liste (« Votre première semaine ») : Balayer, À partir de la droite
+
+  Transition, sur toutes les diapositives : Balayer, durée 2,00 s
+
+  Masque des diapositives :
+      police des titres : Rockwell
+      couleur des titres : Rouge 79, Vert 93, Bleu 47
+      logo : logo-12601880.png, largeur 5,5 cm, en bas à gauche
+
+NOTES DE L'ORATEUR (copiez chaque texte dans la zone de notes de la diapositive indiquée)
+
+  Diapositive « Qui sommes-nous ? » :
+Rappeler que l'entreprise a été créée en 2019 et qu'elle compte aujourd'hui 7 salariés. Faire un tour de table des nouveaux arrivants.
+
+  Diapositive « Contacts utiles » :
+Insister sur le numéro de l'accueil, 01 45 69 30 90 : c'est lui qu'il faut appeler en cas d'absence, avant 8 h 30.

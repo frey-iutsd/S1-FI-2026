@@ -1,0 +1,29 @@
+VOLT VÉLO — PRÉSENTATION D'ACCUEIL DES NOUVEAUX SALARIÉS
+Contrôle PowerPoint — version F — fichier 12602718
+
+VOS RÉGLAGES (ils sont différents pour chaque étudiant)
+
+  Tableau « Nos chiffres clés » (3 colonnes, 4 lignes) :
+      Indicateur              | 2025       | 2026
+      Chiffre d'affaires (k€) | 493        | 598
+      Salariés                | 16         | 17
+      Clients                 | 550        | 640
+
+  Hauteur des quatre images (« Notre équipe ») : 4 cm
+
+  Animation de la liste (« Votre première semaine ») : Balayer, À partir de la gauche
+
+  Transition, sur toutes les diapositives : Fractionner, durée 2,50 s
+
+  Masque des diapositives :
+      police des titres : Palatino Linotype
+      couleur des titres : Rouge 29, Vert 78, Bleu 137
+      logo : logo-12602718.png, largeur 5,5 cm, en bas à gauche
+
+NOTES DE L'ORATEUR (copiez chaque texte dans la zone de notes de la diapositive indiquée)
+
+  Diapositive « Qui sommes-nous ? » :
+Rappeler que l'entreprise a été créée en 2011 et qu'elle compte aujourd'hui 17 salariés. Faire un tour de table des nouveaux arrivants.
+
+  Diapositive « Contacts utiles » :
+Insister sur le numéro de l'accueil, 01 46 35 28 15 : c'est lui qu'il faut appeler en cas d'absence, avant 8 h 30.

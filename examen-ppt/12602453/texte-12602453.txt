@@ -1,0 +1,29 @@
+CAP AILLEURS — PRÉSENTATION D'ACCUEIL DES NOUVEAUX SALARIÉS
+Contrôle PowerPoint — version F — fichier 12602453
+
+VOS RÉGLAGES (ils sont différents pour chaque étudiant)
+
+  Tableau « Nos chiffres clés » (3 colonnes, 4 lignes) :
+      Indicateur              | 2025       | 2026
+      Chiffre d'affaires (k€) | 638        | 716
+      Salariés                | 11         | 13
+      Clients                 | 750        | 820
+
+  Hauteur des quatre images (« Notre équipe ») : 4 cm
+
+  Animation de la liste (« Votre première semaine ») : Balayer, À partir de la gauche
+
+  Transition, sur toutes les diapositives : Fractionner, durée 2,00 s
+
+  Masque des diapositives :
+      police des titres : Book Antiqua
+      couleur des titres : Rouge 29, Vert 78, Bleu 137
+      logo : logo-12602453.png, largeur 4 cm, en bas à gauche
+
+NOTES DE L'ORATEUR (copiez chaque texte dans la zone de notes de la diapositive indiquée)
+
+  Diapositive « Qui sommes-nous ? » :
+Rappeler que l'entreprise a été créée en 2018 et qu'elle compte aujourd'hui 13 salariés. Faire un tour de table des nouveaux arrivants.
+
+  Diapositive « Contacts utiles » :
+Insister sur le numéro de l'accueil, 01 48 59 37 39 : c'est lui qu'il faut appeler en cas d'absence, avant 9 h 30.

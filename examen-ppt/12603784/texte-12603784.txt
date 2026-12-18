@@ -1,0 +1,29 @@
+HORIZON CANAL — PRÉSENTATION D'ACCUEIL DES NOUVEAUX SALARIÉS
+Contrôle PowerPoint — version F — fichier 12603784
+
+VOS RÉGLAGES (ils sont différents pour chaque étudiant)
+
+  Tableau « Nos chiffres clés » (3 colonnes, 4 lignes) :
+      Indicateur              | 2025       | 2026
+      Chiffre d'affaires (k€) | 905        | 1 007
+      Salariés                | 13         | 17
+      Clients                 | 1 280      | 1 420
+
+  Hauteur des quatre images (« Notre équipe ») : 4 cm
+
+  Animation de la liste (« Votre première semaine ») : Balayer, À partir de la gauche
+
+  Transition, sur toutes les diapositives : Fractionner, durée 2,00 s
+
+  Masque des diapositives :
+      police des titres : Georgia
+      couleur des titres : Rouge 92, Vert 58, Bleu 33
+      logo : logo-12603784.png, largeur 5,5 cm, en bas à gauche
+
+NOTES DE L'ORATEUR (copiez chaque texte dans la zone de notes de la diapositive indiquée)
+
+  Diapositive « Qui sommes-nous ? » :
+Rappeler que l'entreprise a été créée en 2015 et qu'elle compte aujourd'hui 17 salariés. Faire un tour de table des nouveaux arrivants.
+
+  Diapositive « Contacts utiles » :
+Insister sur le numéro de l'accueil, 01 41 21 54 58 : c'est lui qu'il faut appeler en cas d'absence, avant 9 h 30.

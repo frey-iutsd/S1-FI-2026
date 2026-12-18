@@ -1,0 +1,29 @@
+BLANC NET — PRÉSENTATION D'ACCUEIL DES NOUVEAUX SALARIÉS
+Contrôle PowerPoint — version F — fichier 12607495
+
+VOS RÉGLAGES (ils sont différents pour chaque étudiant)
+
+  Tableau « Nos chiffres clés » (3 colonnes, 4 lignes) :
+      Indicateur              | 2025       | 2026
+      Chiffre d'affaires (k€) | 480        | 507
+      Salariés                | 7          | 8
+      Clients                 | 470        | 550
+
+  Hauteur des quatre images (« Notre équipe ») : 4 cm
+
+  Animation de la liste (« Votre première semaine ») : Balayer, À partir du haut
+
+  Transition, sur toutes les diapositives : Couvrir, durée 1,50 s
+
+  Masque des diapositives :
+      police des titres : Tahoma
+      couleur des titres : Rouge 15, Vert 82, Bleu 87
+      logo : logo-12607495.png, largeur 4 cm, en bas à gauche
+
+NOTES DE L'ORATEUR (copiez chaque texte dans la zone de notes de la diapositive indiquée)
+
+  Diapositive « Qui sommes-nous ? » :
+Rappeler que l'entreprise a été créée en 2009 et qu'elle compte aujourd'hui 8 salariés. Faire un tour de table des nouveaux arrivants.
+
+  Diapositive « Contacts utiles » :
+Insister sur le numéro de l'accueil, 01 46 99 53 26 : c'est lui qu'il faut appeler en cas d'absence, avant 8 h 30.

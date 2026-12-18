@@ -1,0 +1,29 @@
+TOIT & MOI — PRÉSENTATION D'ACCUEIL DES NOUVEAUX SALARIÉS
+Contrôle PowerPoint — version F — fichier 12600845
+
+VOS RÉGLAGES (ils sont différents pour chaque étudiant)
+
+  Tableau « Nos chiffres clés » (3 colonnes, 4 lignes) :
+      Indicateur              | 2025       | 2026
+      Chiffre d'affaires (k€) | 646        | 703
+      Salariés                | 14         | 18
+      Clients                 | 1 030      | 1 260
+
+  Hauteur des quatre images (« Notre équipe ») : 4 cm
+
+  Animation de la liste (« Votre première semaine ») : Balayer, À partir du haut
+
+  Transition, sur toutes les diapositives : Couvrir, durée 1,50 s
+
+  Masque des diapositives :
+      police des titres : Trebuchet MS
+      couleur des titres : Rouge 91, Vert 42, Bleu 78
+      logo : logo-12600845.png, largeur 5 cm, en bas à gauche
+
+NOTES DE L'ORATEUR (copiez chaque texte dans la zone de notes de la diapositive indiquée)
+
+  Diapositive « Qui sommes-nous ? » :
+Rappeler que l'entreprise a été créée en 2009 et qu'elle compte aujourd'hui 18 salariés. Faire un tour de table des nouveaux arrivants.
+
+  Diapositive « Contacts utiles » :
+Insister sur le numéro de l'accueil, 01 46 33 17 97 : c'est lui qu'il faut appeler en cas d'absence, avant 8 h 30.

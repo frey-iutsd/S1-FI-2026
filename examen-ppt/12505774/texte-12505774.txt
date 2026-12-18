@@ -1,0 +1,29 @@
+PC SERVICE 93 — PRÉSENTATION D'ACCUEIL DES NOUVEAUX SALARIÉS
+Contrôle PowerPoint — version F — fichier 12505774
+
+VOS RÉGLAGES (ils sont différents pour chaque étudiant)
+
+  Tableau « Nos chiffres clés » (3 colonnes, 4 lignes) :
+      Indicateur              | 2025       | 2026
+      Chiffre d'affaires (k€) | 330        | 358
+      Salariés                | 18         | 21
+      Clients                 | 860        | 1 070
+
+  Hauteur des quatre images (« Notre équipe ») : 4,5 cm
+
+  Animation de la liste (« Votre première semaine ») : Balayer, À partir du haut
+
+  Transition, sur toutes les diapositives : Couvrir, durée 1,50 s
+
+  Masque des diapositives :
+      police des titres : Trebuchet MS
+      couleur des titres : Rouge 30, Vert 91, Bleu 79
+      logo : logo-12505774.png, largeur 5 cm, en bas à gauche
+
+NOTES DE L'ORATEUR (copiez chaque texte dans la zone de notes de la diapositive indiquée)
+
+  Diapositive « Qui sommes-nous ? » :
+Rappeler que l'entreprise a été créée en 2019 et qu'elle compte aujourd'hui 21 salariés. Faire un tour de table des nouveaux arrivants.
+
+  Diapositive « Contacts utiles » :
+Insister sur le numéro de l'accueil, 01 49 52 77 57 : c'est lui qu'il faut appeler en cas d'absence, avant 9 h.

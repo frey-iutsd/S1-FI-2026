@@ -1,0 +1,29 @@
+ROUE LIBRE — PRÉSENTATION D'ACCUEIL DES NOUVEAUX SALARIÉS
+Contrôle PowerPoint — version F — fichier secours-F1
+
+VOS RÉGLAGES (ils sont différents pour chaque étudiant)
+
+  Tableau « Nos chiffres clés » (3 colonnes, 4 lignes) :
+      Indicateur              | 2025       | 2026
+      Chiffre d'affaires (k€) | 730        | 811
+      Salariés                | 6          | 10
+      Clients                 | 1 020      | 1 260
+
+  Hauteur des quatre images (« Notre équipe ») : 4,5 cm
+
+  Animation de la liste (« Votre première semaine ») : Balayer, À partir du haut
+
+  Transition, sur toutes les diapositives : Pousser, durée 1,50 s
+
+  Masque des diapositives :
+      police des titres : Tahoma
+      couleur des titres : Rouge 78, Vert 52, Bleu 46
+      logo : logo-secours-F1.png, largeur 4,5 cm, en bas à gauche
+
+NOTES DE L'ORATEUR (copiez chaque texte dans la zone de notes de la diapositive indiquée)
+
+  Diapositive « Qui sommes-nous ? » :
+Rappeler que l'entreprise a été créée en 2021 et qu'elle compte aujourd'hui 10 salariés. Faire un tour de table des nouveaux arrivants.
+
+  Diapositive « Contacts utiles » :
+Insister sur le numéro de l'accueil, 01 43 34 65 71 : c'est lui qu'il faut appeler en cas d'absence, avant 9 h 30.

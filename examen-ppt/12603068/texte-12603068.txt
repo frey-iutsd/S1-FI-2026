@@ -1,0 +1,29 @@
+LA CANTINE MOBILE — PRÉSENTATION D'ACCUEIL DES NOUVEAUX SALARIÉS
+Contrôle PowerPoint — version F — fichier 12603068
+
+VOS RÉGLAGES (ils sont différents pour chaque étudiant)
+
+  Tableau « Nos chiffres clés » (3 colonnes, 4 lignes) :
+      Indicateur              | 2025       | 2026
+      Chiffre d'affaires (k€) | 529        | 624
+      Salariés                | 8          | 12
+      Clients                 | 870        | 990
+
+  Hauteur des quatre images (« Notre équipe ») : 3,5 cm
+
+  Animation de la liste (« Votre première semaine ») : Balayer, À partir de la gauche
+
+  Transition, sur toutes les diapositives : Balayer, durée 1,50 s
+
+  Masque des diapositives :
+      police des titres : Book Antiqua
+      couleur des titres : Rouge 122, Vert 31, Bleu 61
+      logo : logo-12603068.png, largeur 4,5 cm, en bas à gauche
+
+NOTES DE L'ORATEUR (copiez chaque texte dans la zone de notes de la diapositive indiquée)
+
+  Diapositive « Qui sommes-nous ? » :
+Rappeler que l'entreprise a été créée en 2021 et qu'elle compte aujourd'hui 12 salariés. Faire un tour de table des nouveaux arrivants.
+
+  Diapositive « Contacts utiles » :
+Insister sur le numéro de l'accueil, 01 47 67 76 30 : c'est lui qu'il faut appeler en cas d'absence, avant 9 h 30.

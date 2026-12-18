@@ -1,0 +1,29 @@
+BRILLANCE 93 — PRÉSENTATION D'ACCUEIL DES NOUVEAUX SALARIÉS
+Contrôle PowerPoint — version F — fichier 12606104
+
+VOS RÉGLAGES (ils sont différents pour chaque étudiant)
+
+  Tableau « Nos chiffres clés » (3 colonnes, 4 lignes) :
+      Indicateur              | 2025       | 2026
+      Chiffre d'affaires (k€) | 969        | 1 118
+      Salariés                | 17         | 19
+      Clients                 | 360        | 440
+
+  Hauteur des quatre images (« Notre équipe ») : 3,5 cm
+
+  Animation de la liste (« Votre première semaine ») : Balayer, À partir de la droite
+
+  Transition, sur toutes les diapositives : Balayer, durée 2,00 s
+
+  Masque des diapositives :
+      police des titres : Century Gothic
+      couleur des titres : Rouge 91, Vert 42, Bleu 78
+      logo : logo-12606104.png, largeur 4 cm, en bas à gauche
+
+NOTES DE L'ORATEUR (copiez chaque texte dans la zone de notes de la diapositive indiquée)
+
+  Diapositive « Qui sommes-nous ? » :
+Rappeler que l'entreprise a été créée en 2015 et qu'elle compte aujourd'hui 19 salariés. Faire un tour de table des nouveaux arrivants.
+
+  Diapositive « Contacts utiles » :
+Insister sur le numéro de l'accueil, 01 48 68 86 44 : c'est lui qu'il faut appeler en cas d'absence, avant 9 h.

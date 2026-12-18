@@ -1,0 +1,29 @@
+DÉCLIC 93 — PRÉSENTATION D'ACCUEIL DES NOUVEAUX SALARIÉS
+Contrôle PowerPoint — version F — fichier 12601075
+
+VOS RÉGLAGES (ils sont différents pour chaque étudiant)
+
+  Tableau « Nos chiffres clés » (3 colonnes, 4 lignes) :
+      Indicateur              | 2025       | 2026
+      Chiffre d'affaires (k€) | 369        | 425
+      Salariés                | 11         | 12
+      Clients                 | 460        | 530
+
+  Hauteur des quatre images (« Notre équipe ») : 5 cm
+
+  Animation de la liste (« Votre première semaine ») : Balayer, À partir de la droite
+
+  Transition, sur toutes les diapositives : Fractionner, durée 1,50 s
+
+  Masque des diapositives :
+      police des titres : Trebuchet MS
+      couleur des titres : Rouge 78, Vert 52, Bleu 46
+      logo : logo-12601075.png, largeur 4,5 cm, en bas à gauche
+
+NOTES DE L'ORATEUR (copiez chaque texte dans la zone de notes de la diapositive indiquée)
+
+  Diapositive « Qui sommes-nous ? » :
+Rappeler que l'entreprise a été créée en 2017 et qu'elle compte aujourd'hui 12 salariés. Faire un tour de table des nouveaux arrivants.
+
+  Diapositive « Contacts utiles » :
+Insister sur le numéro de l'accueil, 01 46 72 57 64 : c'est lui qu'il faut appeler en cas d'absence, avant 9 h 30.

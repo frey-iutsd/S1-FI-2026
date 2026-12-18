@@ -1,0 +1,29 @@
+PAGE BLANCHE — PRÉSENTATION D'ACCUEIL DES NOUVEAUX SALARIÉS
+Contrôle PowerPoint — version F — fichier 12605616
+
+VOS RÉGLAGES (ils sont différents pour chaque étudiant)
+
+  Tableau « Nos chiffres clés » (3 colonnes, 4 lignes) :
+      Indicateur              | 2025       | 2026
+      Chiffre d'affaires (k€) | 301        | 337
+      Salariés                | 11         | 15
+      Clients                 | 410        | 480
+
+  Hauteur des quatre images (« Notre équipe ») : 5 cm
+
+  Animation de la liste (« Votre première semaine ») : Balayer, À partir de la droite
+
+  Transition, sur toutes les diapositives : Pousser, durée 2,50 s
+
+  Masque des diapositives :
+      police des titres : Verdana
+      couleur des titres : Rouge 75, Vert 46, Bleu 131
+      logo : logo-12605616.png, largeur 5,5 cm, en bas à gauche
+
+NOTES DE L'ORATEUR (copiez chaque texte dans la zone de notes de la diapositive indiquée)
+
+  Diapositive « Qui sommes-nous ? » :
+Rappeler que l'entreprise a été créée en 2016 et qu'elle compte aujourd'hui 15 salariés. Faire un tour de table des nouveaux arrivants.
+
+  Diapositive « Contacts utiles » :
+Insister sur le numéro de l'accueil, 01 44 10 75 92 : c'est lui qu'il faut appeler en cas d'absence, avant 9 h.
