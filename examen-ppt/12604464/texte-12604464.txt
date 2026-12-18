@@ -1,0 +1,29 @@
+VALISE & BOUSSOLE — PRÉSENTATION D'ACCUEIL DES NOUVEAUX SALARIÉS
+Contrôle PowerPoint — version B — fichier 12604464
+
+VOS RÉGLAGES (ils sont différents pour chaque étudiant)
+
+  Tableau « Nos chiffres clés » (3 colonnes, 4 lignes) :
+      Indicateur              | 2025       | 2026
+      Chiffre d'affaires (k€) | 859        | 1 036
+      Salariés                | 13         | 17
+      Clients                 | 360        | 450
+
+  Hauteur des quatre images (« Notre équipe ») : 4 cm
+
+  Animation de la liste (« Votre première semaine ») : Balayer, À partir du haut
+
+  Transition, sur toutes les diapositives : Fractionner, durée 2,00 s
+
+  Masque des diapositives :
+      police des titres : Trebuchet MS
+      couleur des titres : Rouge 122, Vert 31, Bleu 61
+      logo : logo-12604464.png, largeur 4,5 cm, en bas à droite
+
+NOTES DE L'ORATEUR (copiez chaque texte dans la zone de notes de la diapositive indiquée)
+
+  Diapositive « Qui sommes-nous ? » :
+Rappeler que l'entreprise a été créée en 2020 et qu'elle compte aujourd'hui 17 salariés. Faire un tour de table des nouveaux arrivants.
+
+  Diapositive « Votre première semaine » :
+Préciser que le tuteur, Hugo, accueille les nouveaux le lundi à 9 h. Distribuer les badges à la fin de la présentation.

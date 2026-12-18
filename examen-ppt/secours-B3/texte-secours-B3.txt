@@ -1,0 +1,29 @@
+ROULE MA POULE — PRÉSENTATION D'ACCUEIL DES NOUVEAUX SALARIÉS
+Contrôle PowerPoint — version B — fichier secours-B3
+
+VOS RÉGLAGES (ils sont différents pour chaque étudiant)
+
+  Tableau « Nos chiffres clés » (3 colonnes, 4 lignes) :
+      Indicateur              | 2025       | 2026
+      Chiffre d'affaires (k€) | 368        | 413
+      Salariés                | 16         | 20
+      Clients                 | 400        | 480
+
+  Hauteur des quatre images (« Notre équipe ») : 5 cm
+
+  Animation de la liste (« Votre première semaine ») : Balayer, À partir de la gauche
+
+  Transition, sur toutes les diapositives : Balayer, durée 2,50 s
+
+  Masque des diapositives :
+      police des titres : Book Antiqua
+      couleur des titres : Rouge 91, Vert 42, Bleu 78
+      logo : logo-secours-B3.png, largeur 4,5 cm, en bas à droite
+
+NOTES DE L'ORATEUR (copiez chaque texte dans la zone de notes de la diapositive indiquée)
+
+  Diapositive « Qui sommes-nous ? » :
+Rappeler que l'entreprise a été créée en 2009 et qu'elle compte aujourd'hui 20 salariés. Faire un tour de table des nouveaux arrivants.
+
+  Diapositive « Votre première semaine » :
+Préciser que le tuteur, Hugo, accueille les nouveaux le lundi à 9 h. Distribuer les badges à la fin de la présentation.

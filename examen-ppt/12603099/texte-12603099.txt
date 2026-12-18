@@ -1,0 +1,29 @@
+BRIN DE LILAS — PRÉSENTATION D'ACCUEIL DES NOUVEAUX SALARIÉS
+Contrôle PowerPoint — version B — fichier 12603099
+
+VOS RÉGLAGES (ils sont différents pour chaque étudiant)
+
+  Tableau « Nos chiffres clés » (3 colonnes, 4 lignes) :
+      Indicateur              | 2025       | 2026
+      Chiffre d'affaires (k€) | 344        | 398
+      Salariés                | 13         | 17
+      Clients                 | 310        | 360
+
+  Hauteur des quatre images (« Notre équipe ») : 4 cm
+
+  Animation de la liste (« Votre première semaine ») : Balayer, À partir de la droite
+
+  Transition, sur toutes les diapositives : Balayer, durée 1,50 s
+
+  Masque des diapositives :
+      police des titres : Tahoma
+      couleur des titres : Rouge 92, Vert 58, Bleu 33
+      logo : logo-12603099.png, largeur 5 cm, en bas à droite
+
+NOTES DE L'ORATEUR (copiez chaque texte dans la zone de notes de la diapositive indiquée)
+
+  Diapositive « Qui sommes-nous ? » :
+Rappeler que l'entreprise a été créée en 2012 et qu'elle compte aujourd'hui 17 salariés. Faire un tour de table des nouveaux arrivants.
+
+  Diapositive « Votre première semaine » :
+Préciser que le tuteur, Moussa, accueille les nouveaux le mercredi à 9 h. Distribuer les badges à la fin de la présentation.

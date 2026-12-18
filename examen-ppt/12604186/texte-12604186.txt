@@ -1,0 +1,29 @@
+FLEURS DU BASSIN — PRÉSENTATION D'ACCUEIL DES NOUVEAUX SALARIÉS
+Contrôle PowerPoint — version B — fichier 12604186
+
+VOS RÉGLAGES (ils sont différents pour chaque étudiant)
+
+  Tableau « Nos chiffres clés » (3 colonnes, 4 lignes) :
+      Indicateur              | 2025       | 2026
+      Chiffre d'affaires (k€) | 410        | 439
+      Salariés                | 10         | 12
+      Clients                 | 640        | 770
+
+  Hauteur des quatre images (« Notre équipe ») : 4,5 cm
+
+  Animation de la liste (« Votre première semaine ») : Balayer, À partir de la droite
+
+  Transition, sur toutes les diapositives : Fractionner, durée 2,50 s
+
+  Masque des diapositives :
+      police des titres : Constantia
+      couleur des titres : Rouge 78, Vert 52, Bleu 46
+      logo : logo-12604186.png, largeur 5 cm, en bas à droite
+
+NOTES DE L'ORATEUR (copiez chaque texte dans la zone de notes de la diapositive indiquée)
+
+  Diapositive « Qui sommes-nous ? » :
+Rappeler que l'entreprise a été créée en 2014 et qu'elle compte aujourd'hui 12 salariés. Faire un tour de table des nouveaux arrivants.
+
+  Diapositive « Votre première semaine » :
+Préciser que le tuteur, Thomas, accueille les nouveaux le mardi à 9 h 30. Distribuer les badges à la fin de la présentation.

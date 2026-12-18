@@ -1,0 +1,29 @@
+TIF & STYLE — PRÉSENTATION D'ACCUEIL DES NOUVEAUX SALARIÉS
+Contrôle PowerPoint — version B — fichier 12606998
+
+VOS RÉGLAGES (ils sont différents pour chaque étudiant)
+
+  Tableau « Nos chiffres clés » (3 colonnes, 4 lignes) :
+      Indicateur              | 2025       | 2026
+      Chiffre d'affaires (k€) | 317        | 366
+      Salariés                | 12         | 13
+      Clients                 | 1 120      | 1 300
+
+  Hauteur des quatre images (« Notre équipe ») : 4 cm
+
+  Animation de la liste (« Votre première semaine ») : Balayer, À partir de la droite
+
+  Transition, sur toutes les diapositives : Fractionner, durée 2,00 s
+
+  Masque des diapositives :
+      police des titres : Book Antiqua
+      couleur des titres : Rouge 31, Vert 58, Bleu 95
+      logo : logo-12606998.png, largeur 5 cm, en bas à droite
+
+NOTES DE L'ORATEUR (copiez chaque texte dans la zone de notes de la diapositive indiquée)
+
+  Diapositive « Qui sommes-nous ? » :
+Rappeler que l'entreprise a été créée en 2017 et qu'elle compte aujourd'hui 13 salariés. Faire un tour de table des nouveaux arrivants.
+
+  Diapositive « Votre première semaine » :
+Préciser que le tuteur, Karim, accueille les nouveaux le mardi à 9 h. Distribuer les badges à la fin de la présentation.

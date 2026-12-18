@@ -1,0 +1,29 @@
+LAVOIR MODERNE — PRÉSENTATION D'ACCUEIL DES NOUVEAUX SALARIÉS
+Contrôle PowerPoint — version B — fichier 12606638
+
+VOS RÉGLAGES (ils sont différents pour chaque étudiant)
+
+  Tableau « Nos chiffres clés » (3 colonnes, 4 lignes) :
+      Indicateur              | 2025       | 2026
+      Chiffre d'affaires (k€) | 599        | 665
+      Salariés                | 17         | 18
+      Clients                 | 340        | 370
+
+  Hauteur des quatre images (« Notre équipe ») : 5 cm
+
+  Animation de la liste (« Votre première semaine ») : Balayer, À partir de la gauche
+
+  Transition, sur toutes les diapositives : Pousser, durée 1,50 s
+
+  Masque des diapositives :
+      police des titres : Book Antiqua
+      couleur des titres : Rouge 91, Vert 42, Bleu 78
+      logo : logo-12606638.png, largeur 5,5 cm, en bas à droite
+
+NOTES DE L'ORATEUR (copiez chaque texte dans la zone de notes de la diapositive indiquée)
+
+  Diapositive « Qui sommes-nous ? » :
+Rappeler que l'entreprise a été créée en 2016 et qu'elle compte aujourd'hui 18 salariés. Faire un tour de table des nouveaux arrivants.
+
+  Diapositive « Votre première semaine » :
+Préciser que le tuteur, Fatou, accueille les nouveaux le jeudi à 8 h 30. Distribuer les badges à la fin de la présentation.

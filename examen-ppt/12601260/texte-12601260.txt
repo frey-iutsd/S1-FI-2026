@@ -1,0 +1,29 @@
+PÉTALES & CO — PRÉSENTATION D'ACCUEIL DES NOUVEAUX SALARIÉS
+Contrôle PowerPoint — version B — fichier 12601260
+
+VOS RÉGLAGES (ils sont différents pour chaque étudiant)
+
+  Tableau « Nos chiffres clés » (3 colonnes, 4 lignes) :
+      Indicateur              | 2025       | 2026
+      Chiffre d'affaires (k€) | 337        | 410
+      Salariés                | 9          | 12
+      Clients                 | 560        | 640
+
+  Hauteur des quatre images (« Notre équipe ») : 4 cm
+
+  Animation de la liste (« Votre première semaine ») : Balayer, À partir de la droite
+
+  Transition, sur toutes les diapositives : Pousser, durée 1,50 s
+
+  Masque des diapositives :
+      police des titres : Century Gothic
+      couleur des titres : Rouge 79, Vert 93, Bleu 47
+      logo : logo-12601260.png, largeur 4,5 cm, en bas à droite
+
+NOTES DE L'ORATEUR (copiez chaque texte dans la zone de notes de la diapositive indiquée)
+
+  Diapositive « Qui sommes-nous ? » :
+Rappeler que l'entreprise a été créée en 2015 et qu'elle compte aujourd'hui 12 salariés. Faire un tour de table des nouveaux arrivants.
+
+  Diapositive « Votre première semaine » :
+Préciser que le tuteur, Moussa, accueille les nouveaux le lundi à 9 h 30. Distribuer les badges à la fin de la présentation.

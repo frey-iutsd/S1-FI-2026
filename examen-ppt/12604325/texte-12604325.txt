@@ -1,0 +1,29 @@
+LINGE EXPRESS — PRÉSENTATION D'ACCUEIL DES NOUVEAUX SALARIÉS
+Contrôle PowerPoint — version B — fichier 12604325
+
+VOS RÉGLAGES (ils sont différents pour chaque étudiant)
+
+  Tableau « Nos chiffres clés » (3 colonnes, 4 lignes) :
+      Indicateur              | 2025       | 2026
+      Chiffre d'affaires (k€) | 553        | 647
+      Salariés                | 15         | 16
+      Clients                 | 1 020      | 1 180
+
+  Hauteur des quatre images (« Notre équipe ») : 4,5 cm
+
+  Animation de la liste (« Votre première semaine ») : Balayer, À partir du haut
+
+  Transition, sur toutes les diapositives : Fractionner, durée 2,50 s
+
+  Masque des diapositives :
+      police des titres : Rockwell
+      couleur des titres : Rouge 31, Vert 58, Bleu 95
+      logo : logo-12604325.png, largeur 5 cm, en bas à droite
+
+NOTES DE L'ORATEUR (copiez chaque texte dans la zone de notes de la diapositive indiquée)
+
+  Diapositive « Qui sommes-nous ? » :
+Rappeler que l'entreprise a été créée en 2017 et qu'elle compte aujourd'hui 16 salariés. Faire un tour de table des nouveaux arrivants.
+
+  Diapositive « Votre première semaine » :
+Préciser que le tuteur, Nadia, accueille les nouveaux le lundi à 9 h. Distribuer les badges à la fin de la présentation.

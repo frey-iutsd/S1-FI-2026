@@ -1,0 +1,29 @@
+BUG FREE — PRÉSENTATION D'ACCUEIL DES NOUVEAUX SALARIÉS
+Contrôle PowerPoint — version B — fichier 12602455
+
+VOS RÉGLAGES (ils sont différents pour chaque étudiant)
+
+  Tableau « Nos chiffres clés » (3 colonnes, 4 lignes) :
+      Indicateur              | 2025       | 2026
+      Chiffre d'affaires (k€) | 527        | 575
+      Salariés                | 6          | 10
+      Clients                 | 320        | 380
+
+  Hauteur des quatre images (« Notre équipe ») : 4 cm
+
+  Animation de la liste (« Votre première semaine ») : Balayer, À partir de la droite
+
+  Transition, sur toutes les diapositives : Balayer, durée 2,50 s
+
+  Masque des diapositives :
+      police des titres : Rockwell
+      couleur des titres : Rouge 122, Vert 31, Bleu 61
+      logo : logo-12602455.png, largeur 4,5 cm, en bas à droite
+
+NOTES DE L'ORATEUR (copiez chaque texte dans la zone de notes de la diapositive indiquée)
+
+  Diapositive « Qui sommes-nous ? » :
+Rappeler que l'entreprise a été créée en 2010 et qu'elle compte aujourd'hui 10 salariés. Faire un tour de table des nouveaux arrivants.
+
+  Diapositive « Votre première semaine » :
+Préciser que le tuteur, Samir, accueille les nouveaux le lundi à 8 h 30. Distribuer les badges à la fin de la présentation.
